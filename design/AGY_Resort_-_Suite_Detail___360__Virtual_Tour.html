@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-primary": "#3c2f00", "surface-tint": "#e9c349", "on-tertiary": "#571e00", "inverse-surface": "#dfe4e0", "surface-container": "#1c211f", "surface-container-lowest": "#0a0f0d", "primary-container": "#d4af37", "on-secondary-fixed-variant": "#314c42", "surface-variant": "#313633", "inverse-primary": "#735c00", "outline-variant": "#4d4635", "primary-fixed-dim": "#e9c349", "error": "#ffb4ab", "tertiary-fixed-dim": "#ffb595", "tertiary-container": "#ff996a", "secondary-fixed": "#cbe9db", "background": "#0f1412", "outline": "#99907c", "on-secondary-fixed": "#042017", "on-primary-fixed": "#241a00", "primary-fixed": "#ffe088", "surface-container-highest": "#313633", "on-tertiary-container": "#792d00", "on-primary-fixed-variant": "#574500", "secondary": "#afcdbf", "surface-dim": "#0f1412", "surface-container-low": "#181d1b", "on-tertiary-fixed": "#360f00", "on-surface": "#dfe4e0", "on-secondary": "#1a352c", "secondary-fixed-dim": "#afcdbf", "tertiary": "#ffc1a6", "surface-container-high": "#262b29", "surface-bright": "#353a38", "surface": "#0f1412", "error-container": "#93000a", "on-secondary-container": "#a4c2b5", "on-tertiary-fixed-variant": "#7c2e00", "tertiary-fixed": "#ffdbcd", "on-background": "#dfe4e0", "inverse-on-surface": "#2c322f", "on-primary-container": "#554300", "primary": "#f2ca50", "on-error": "#690005", "on-surface-variant": "#d0c5af", "secondary-container": "#365146", "on-error-container": "#ffdad6" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-xs": "0.25rem", "space-sm": "0.5rem", "space-xl": "2.5rem", "gutter": "1rem", "space-md": "1rem", "margin": "1.5rem", "gutter-mobile": "0.75rem", "margin-mobile": "1.25rem", "space-lg": "1.5rem" }, fontFamily: { "headline-lg": ["Playfair Display"], "display-lg-mobile": ["Playfair Display"], "label-sm": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "display-lg": ["Playfair Display"], "label-lg": ["Plus Jakarta Sans"], "headline-md": ["Playfair Display"], "label-md": ["Plus Jakarta Sans"], "headline-sm": ["Playfair Display"], "body-sm": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"] }, fontSize: { "headline-lg": ["32px", { lineHeight: "40px", letterSpacing: "-0.01em", fontWeight: "600" }], "display-lg-mobile": ["36px", { lineHeight: "44px", letterSpacing: "-0.01em", fontWeight: "600" }], "label-sm": ["10px", { lineHeight: "14px", letterSpacing: "0.12em", fontWeight: "700" }], "body-lg": ["16px", { lineHeight: "26px", letterSpacing: "0.01em", fontWeight: "400" }], "display-lg": ["48px", { lineHeight: "56px", letterSpacing: "-0.02em", fontWeight: "600" }], "label-lg": ["14px", { lineHeight: "20px", letterSpacing: "0.06em", fontWeight: "600" }], "headline-md": ["26px", { lineHeight: "34px", letterSpacing: "0em", fontWeight: "500" }], "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.08em", fontWeight: "600" }], "headline-sm": ["20px", { lineHeight: "28px", letterSpacing: "0.01em", fontWeight: "500" }], "body-sm": ["12px", { lineHeight: "18px", letterSpacing: "0.01em", fontWeight: "400" }], "body-md": ["14px", { lineHeight: "22px", letterSpacing: "0em", fontWeight: "400" }] } } } }</script><style>@layer base{html,body{width:100vw;min-height:100%;margin:0;padding:0;background-color:#0f1412;color:#dfe4e0;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface-container-low/85 backdrop-blur-xl shadow-[0_4px_24px_rgba(0,0,0,0.45)]"><div class="h-20 px-margin-mobile flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><img alt="AGY Resort 5-Star Crest Logo" class="h-8 w-auto object-contain shrink-0" src="https://lh3.googleusercontent.com/aida/ALJJyrDIpg8zH2NbeHEG1Fuvc9cJ83xBt59m4t8MTELQLpVzhCfSTcQuswhjlEFy7j67fu78oYcuex8rXnO0FrxyNxGmdrLxhK_wpNf_LSN2wQ6HAnkxrCdGvoC9bIyzW13QoUvLigEZWnHpYflQaC-YOJB_lVGhHouEEYd82LEVJB-3emkTMHz5u6_7cHc5yYTnoZJiWaVZVlxviJL-nsBcV0BGa9_5sJ2_y2FEbkZTVLA"/><div class="flex flex-col min-w-0"><span class="font-headline-sm text-headline-sm text-primary tracking-wide leading-none truncate">AGY Resort</span><div class="inline-flex items-center gap-1 bg-surface-container/90 px-2 py-0.5 rounded-full mt-1 w-max"><span class="material-symbols-outlined text-primary text-[12px] leading-none shrink-0">location_on</span><span class="font-label-sm text-label-sm text-on-surface-variant truncate uppercase">Goa / Bali</span></div></div></div><div class="flex items-center gap-space-xs shrink-0"><span class="sr-only">Resort Portal</span><button aria-label="Notifications" class="relative w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-primary shadow-[0_0_8px_rgba(242,202,80,0.8)]"></span></button><button aria-label="VIP Guest Profile" class="relative p-0.5 rounded-full ring-1 ring-primary/40 hover:ring-primary transition-all ml-1"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKpOGh1IPr2HV5Xte9ZKdBbuX4pQLtu0SQu-PaFf1n2S-hEggg3HxI4Zi9mkU3DPd5GI88LMwtAE44odkFu_rEy5YaO22UpAo0xtzr-E9nmpy0RqIECLzUatMQ7DxcyFAqAWtOoMvPXc4w0ph4x5PwZIWEqG7XJ5S6MOhyX7cSZIt2HSoPHb0Kpn-NGjIhMiuZxpD_1rOJHwhuDvlMv7lDu37-vuZJCe0bEUUck3k"/></button></div></div></header><main class="flex-1 flex flex-col relative w-full pt-20 pb-28 bg-surface"><div class="flex flex-col w-full">
+<!-- 1. Immersive Hero Gallery & 360° Trigger -->
+<section class="relative w-full h-80 overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover" data-alt="Ultra-luxury oceanfront presidential villa at twilight overlooking a calm deep emerald sea, featuring a cantilevered heated infinity pool with warm champagne gold underwater lighting, dark teakwood sun deck, lush tropical palms, and floor-to-ceiling glass walls glowing softly from within, nocturnal opulence editorial photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmNPtwNBXZ5ZBxWs6c8JJbSnymVqebGjSh14YzaO8nj4nr8GIZPRiLAjVooD0MsEGv4hSlmnKzrb0OeozEtyMo5y29ogspXLXP4jWrqDb93wmKGA2fVaEg5K41ZUMvK6rexX4PH7EXJ7sb5Ugo0UL8bz9yXQwN8-XA3hIYCKDvCmKTZqHquOeVKDHUNt63uBSlEqaYsikWfBNTFoeV0P00Iuvqiv-vjmRZucuPJbE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/35 to-surface/65"></div>
+<!-- Top Action Bar -->
+<div class="absolute top-space-md left-margin-mobile right-margin-mobile flex items-center justify-between">
+<button aria-label="Go back" class="w-10 h-10 rounded-full bg-surface-container-low/80 backdrop-blur-md flex items-center justify-center text-on-surface hover:text-primary transition-colors shadow-lg" type="button">
+<span class="material-symbols-outlined text-[20px]">arrow_back</span>
+</button>
+<div class="flex items-center gap-space-sm">
+<button aria-label="Save to favorites" class="w-10 h-10 rounded-full bg-surface-container-low/80 backdrop-blur-md flex items-center justify-center text-on-surface hover:text-primary transition-all shadow-lg" id="favoriteBtn" type="button">
+<span class="material-symbols-outlined text-[20px]" id="favoriteIcon">favorite</span>
+</button>
+<button aria-label="Share villa" class="w-10 h-10 rounded-full bg-surface-container-low/80 backdrop-blur-md flex items-center justify-center text-on-surface hover:text-primary transition-colors shadow-lg" type="button">
+<span class="material-symbols-outlined text-[20px]">share</span>
+</button>
+</div>
+</div>
+<!-- Floating Golden Badges & 360° Virtual Tour Trigger -->
+<div class="absolute bottom-space-md left-margin-mobile right-margin-mobile flex flex-col gap-space-sm">
+<div class="flex flex-wrap items-center gap-space-sm">
+<span class="px-3 py-1 rounded-full bg-secondary-container/90 backdrop-blur-md text-on-secondary-container font-label-sm text-label-sm uppercase shadow-md">
+          PRESIDENTIAL SANCTUARY
+        </span>
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-surface-container-low/90 backdrop-blur-md text-primary font-label-sm text-label-sm shadow-md">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+          5.0 (68 VIP Reviews)
+        </span>
+</div>
+<button class="w-full py-3 px-space-md rounded-full bg-gradient-to-r from-primary-fixed via-primary to-primary-container text-on-primary font-label-md text-label-md uppercase flex items-center justify-center gap-space-sm shadow-[0_0_24px_rgba(242,202,80,0.35)] hover:brightness-105 active:scale-[0.99] transition-all" id="openVirtualTourBtn" type="button">
+<span class="material-symbols-outlined text-[20px]">360</span>
+<span>360° Virtual Tour</span>
+</button>
+</div>
+</section>
+<!-- 2. Suite Title & Pricing Header -->
+<section class="px-margin-mobile pt-space-lg pb-space-md flex flex-col gap-space-sm">
+<div class="flex flex-col gap-space-xs">
+<h1 class="font-headline-lg text-headline-lg text-on-surface">Oceanfront Villa 108</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        North Lagoon Sanctuary • 3,400 sq.ft • Up to 4 Guests
+      </p>
+</div>
+<div class="flex flex-wrap items-baseline justify-between gap-space-sm pt-space-xs">
+<div class="flex items-baseline gap-1">
+<span class="font-headline-md text-headline-md text-primary">$1,450</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">/ night</span>
+</div>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">verified</span>
+        Includes Private Butler &amp; Helipad Transfer
+      </span>
+</div>
+</section>
+<!-- 3. Interactive Amenities & Highlights (2x2 Glassmorphic Grid) -->
+<section class="px-margin-mobile pb-space-lg">
+<div class="grid grid-cols-2 gap-gutter-mobile">
+<div class="bg-surface-container/80 backdrop-blur-md rounded-xl p-space-md flex items-center gap-space-sm shadow-md">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]">pool</span>
+</div>
+<div class="min-w-0">
+<p class="font-label-md text-label-md text-on-surface truncate">180° Infinity Pool</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Heated saltwater</p>
+</div>
+</div>
+<div class="bg-surface-container/80 backdrop-blur-md rounded-xl p-space-md flex items-center gap-space-sm shadow-md">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]">room_service</span>
+</div>
+<div class="min-w-0">
+<p class="font-label-md text-label-md text-on-surface truncate">Dedicated Butler</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">24/7 bespoke service</p>
+</div>
+</div>
+<div class="bg-surface-container/80 backdrop-blur-md rounded-xl p-space-md flex items-center gap-space-sm shadow-md">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]">beach_access</span>
+</div>
+<div class="min-w-0">
+<p class="font-label-md text-label-md text-on-surface truncate">Private Beach</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Direct cove access</p>
+</div>
+</div>
+<div class="bg-surface-container/80 backdrop-blur-md rounded-xl p-space-md flex items-center gap-space-sm shadow-md">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]">spa</span>
+</div>
+<div class="min-w-0">
+<p class="font-label-md text-label-md text-on-surface truncate">In-Villa Spa</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Private pavilion</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Curated Suite Description & Interactive Tabs -->
+<section class="px-margin-mobile pb-space-xl flex flex-col gap-space-md">
+<!-- Tab Toggle -->
+<div class="flex items-center gap-space-xs p-1 rounded-full bg-surface-container-low">
+<button class="tab-btn flex-1 py-2 px-3 rounded-full bg-primary text-on-primary font-label-md text-label-md transition-all" data-tab="overview" type="button">
+        Overview
+      </button>
+<button class="tab-btn flex-1 py-2 px-3 rounded-full text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all" data-tab="amenities" type="button">
+        Amenities
+      </button>
+<button class="tab-btn flex-1 py-2 px-3 rounded-full text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all" data-tab="policies" type="button">
+        Suite Policies
+      </button>
+</div>
+<!-- Tab Panel: Overview -->
+<div class="tab-panel flex flex-col gap-space-md" id="tab-overview">
+<div class="bg-surface-container rounded-xl p-space-md flex flex-col gap-space-sm shadow-lg">
+<h2 class="font-headline-sm text-headline-sm text-primary">A Sanctuary Carved Above the Sea</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Suspended above the North Lagoon, Oceanfront Villa 108 frames uninterrupted emerald sea horizons through retractable floor-to-ceiling glass. Step onto your hand-oiled Burmese teakwood deck, where a private heated infinity pool meets the twilight sky.
+        </p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Inside, bespoke brass filigree, midnight-toned marble, and an open-air spa pavilion create an intimate retreat designed for unhurried luxury.
+        </p>
+</div>
+<div class="relative w-full h-44 rounded-xl overflow-hidden shadow-lg">
+<img class="w-full h-full object-cover" data-alt="Interior of a luxury oceanfront master suite at night with a low-profile king bed dressed in crisp charcoal and champagne silk linens, warm recessed golden cove lighting, dark teakwood flooring, and open glass doors leading to a private oceanfront terrace." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNw-KDz8_mMYFUUkekVd1tJR5s1ZtQD9RGgyKK9TDuxqlpWYV0xRFa1OajfFkbBxMTi7Zdta2Gl_iM0P4ri6UTPicm_-kMgOO-Moz3yUmnGI7thzmQu2kvNI1keu-ItAHhSELofK_Tl_G7VHc4kav-cbE6WDUtyt3LTolA7w6TZA7VDbGVoRA0t4XLT5w5OWLLl0jc7ghhwNqQnWFYgrpqWJvnwLA_iGY-DaO3x3g"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/90 via-transparent to-transparent"></div>
+<div class="absolute bottom-space-sm left-space-md right-space-md flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-on-surface">Master Ocean Suite</span>
+<span class="font-label-sm text-label-sm text-primary uppercase">3,400 SQ.FT</span>
+</div>
+</div>
+</div>
+<!-- Tab Panel: Amenities -->
+<div class="tab-panel hidden bg-surface-container rounded-xl p-space-md flex flex-col gap-space-sm shadow-lg" id="tab-amenities">
+<h2 class="font-headline-sm text-headline-sm text-primary">Bespoke Villa Inclusions</h2>
+<ul class="flex flex-col gap-space-sm font-body-md text-body-md text-on-surface-variant">
+<li class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span>Bang &amp; Olufsen Beosound architectural audio system</span>
+</li>
+<li class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span>Private temperature-controlled vintage wine cellar</span>
+</li>
+<li class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span>Sunken limestone soaking tub &amp; outdoor rain shower</span>
+</li>
+<li class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span>Complimentary sunset yacht charter (once per stay)</span>
+</li>
+</ul>
+</div>
+<!-- Tab Panel: Suite Policies -->
+<div class="tab-panel hidden bg-surface-container rounded-xl p-space-md flex flex-col gap-space-sm shadow-lg" id="tab-policies">
+<h2 class="font-headline-sm text-headline-sm text-primary">Stay &amp; Arrival Protocol</h2>
+<div class="flex flex-col gap-space-sm font-body-md text-body-md text-on-surface-variant">
+<p><strong class="text-on-surface">Check-in / Check-out:</strong> 3:00 PM arrival • 12:00 PM departure (flexible for VIP transfers).</p>
+<p><strong class="text-on-surface">Helipad Transfer:</strong> Direct 12-minute flight from Goa International Airport coordinated by your butler.</p>
+<p><strong class="text-on-surface">Cancellation:</strong> Complimentary modifications up to 7 days prior to arrival.</p>
+</div>
+</div>
+</section>
+<!-- 5. Sticky Bottom Booking Bar -->
+<div class="sticky bottom-20 z-30 mx-margin-mobile mb-space-md rounded-2xl bg-surface-container-low/95 backdrop-blur-xl shadow-2xl p-space-md flex items-center justify-between gap-space-sm">
+<div class="flex flex-col min-w-0">
+<div class="flex items-baseline gap-1">
+<span class="font-headline-sm text-headline-sm text-primary">$1,450</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">/ night</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">Oct 24 – Oct 28 • 4 Nights</span>
+</div>
+<button class="px-5 py-3 rounded-full bg-gradient-to-r from-primary-fixed via-primary to-primary-container text-on-primary font-label-md text-label-md uppercase shrink-0 shadow-[0_0_20px_rgba(242,202,80,0.28)] hover:brightness-105 active:scale-[0.98] transition-all" type="button">
+      BOOK SUITE
+    </button>
+</div>
+<!-- 6. Interactive 360° Virtual Tour Modal -->
+<div aria-labelledby="tourModalTitle" aria-modal="true" class="fixed inset-0 z-50 hidden items-center justify-center bg-surface-container-lowest/95 backdrop-blur-2xl p-margin-mobile" id="virtualTourModal" role="dialog">
+<div class="w-full max-w-md bg-surface-container rounded-2xl overflow-hidden shadow-2xl flex flex-col">
+<!-- Modal Header -->
+<div class="px-space-md py-space-sm bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-2.5 h-2.5 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-primary uppercase" id="tourModalTitle">360° LIVE VIEW</span>
+</div>
+<button aria-label="Close 360 Virtual Tour" class="w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface hover:text-primary transition-colors" id="closeVirtualTourBtn" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Simulated 360° Panoramic Viewer -->
+<div class="relative w-full h-72 overflow-hidden bg-surface-container-lowest">
+<div class="w-full h-full bg-cover transition-all duration-500 ease-out" data-alt="Wide panoramic 360-degree view of a luxury oceanfront villa terrace at twilight, showcasing an infinity pool, teakwood loungers, glass-walled master suite, and deep emerald sea horizon under a starry sky." id="panoramaViewport" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDEPl9IMNI2zVABJhkPSPAR7mC8HO_iNgwpcEJnHctb_KBuP3P4HV3cFDj9TjJqhIvjGAJnEoTeJ2hXOYi3-5c3tS-TPbVh6BzaTwUWcUkEvLO21efVk7xE6I0zMQd9_Wjj8UtmhsYX6pPIXOUv4Tw_9-cnuP9bfmhaZED-_1qBmr9DgKz6tejlFc7E-GDxz_HaloRXtBe-dDvtyMjQrjr_Ml_noODbmxC20qjy_HQ'); background-position: 50% 50%;"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/90 via-transparent to-surface-container-lowest/30 pointer-events-none"></div>
+<!-- Interactive Hotspot Pins -->
+<button class="hotspot-pin absolute top-1/2 left-1/4 -translate-x-1/2 -translate-y-1/2 px-2.5 py-1 rounded-full bg-primary text-on-primary font-label-sm text-label-sm shadow-lg flex items-center gap-1 hover:scale-105 transition-transform" data-hotspot="pool" type="button">
+<span class="material-symbols-outlined text-[14px]">pool</span>
+<span>Infinity Pool</span>
+</button>
+<button class="hotspot-pin absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 px-2.5 py-1 rounded-full bg-surface-container-low/90 text-on-surface font-label-sm text-label-sm shadow-lg flex items-center gap-1 hover:scale-105 transition-transform" data-hotspot="suite" type="button">
+<span class="material-symbols-outlined text-[14px]">bed</span>
+<span>Master Suite</span>
+</button>
+<button class="hotspot-pin absolute top-1/2 right-1/4 translate-x-1/2 -translate-y-1/2 px-2.5 py-1 rounded-full bg-surface-container-low/90 text-on-surface font-label-sm text-label-sm shadow-lg flex items-center gap-1 hover:scale-105 transition-transform" data-hotspot="spa" type="button">
+<span class="material-symbols-outlined text-[14px]">spa</span>
+<span>Spa Bath</span>
+</button>
+<!-- Left/Right Rotation Controls -->
+<button aria-label="Pan left" class="absolute left-space-sm top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-surface-container-low/80 backdrop-blur-md flex items-center justify-center text-on-surface hover:text-primary" id="panLeftBtn" type="button">
+<span class="material-symbols-outlined text-[20px]">chevron_left</span>
+</button>
+<button aria-label="Pan right" class="absolute right-space-sm top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-surface-container-low/80 backdrop-blur-md flex items-center justify-center text-on-surface hover:text-primary" id="panRightBtn" type="button">
+<span class="material-symbols-outlined text-[20px]">chevron_right</span>
+</button>
+</div>
+<!-- Active Hotspot Caption -->
+<div class="p-space-md bg-surface-container flex flex-col gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-primary" id="hotspotTitle">Infinity Pool Deck</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant" id="hotspotDesc">
+          180° heated saltwater infinity edge overlooking the North Lagoon, framed by Burmese teakwood loungers.
+        </p>
+</div>
+</div>
+</div>
+</div>
+<script>
+  (function () {
+    // Favorite Heart Toggle
+    const favBtn = document.getElementById('favoriteBtn');
+    const favIcon = document.getElementById('favoriteIcon');
+    let isFav = false;
+    if (favBtn && favIcon) {
+      favBtn.addEventListener('click', function () {
+        isFav = !isFav;
+        favIcon.style.fontVariationSettings = isFav ? "'FILL' 1" : "'FILL' 0";
+        favBtn.classList.toggle('text-primary', isFav);
+        favBtn.classList.toggle('text-on-surface', !isFav);
+      });
+    }
+
+    // Interactive Tabs (Overview, Amenities, Suite Policies)
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const tabPanels = document.querySelectorAll('.tab-panel');
+    tabBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        const target = btn.getAttribute('data-tab');
+        tabBtns.forEach(function (b) {
+          b.classList.remove('bg-primary', 'text-on-primary');
+          b.classList.add('text-on-surface-variant');
+        });
+        btn.classList.add('bg-primary', 'text-on-primary');
+        btn.classList.remove('text-on-surface-variant');
+
+        tabPanels.forEach(function (panel) {
+          if (panel.id === 'tab-' + target) {
+            panel.classList.remove('hidden');
+          } else {
+            panel.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // 360° Virtual Tour Modal
+    const modal = document.getElementById('virtualTourModal');
+    const openBtn = document.getElementById('openVirtualTourBtn');
+    const closeBtn = document.getElementById('closeVirtualTourBtn');
+    const viewport = document.getElementById('panoramaViewport');
+    const panLeftBtn = document.getElementById('panLeftBtn');
+    const panRightBtn = document.getElementById('panRightBtn');
+    const hotspotTitle = document.getElementById('hotspotTitle');
+    const hotspotDesc = document.getElementById('hotspotDesc');
+    const hotspotPins = document.querySelectorAll('.hotspot-pin');
+
+    let panX = 50;
+
+    const hotspots = {
+      pool: {
+        title: 'Infinity Pool Deck',
+        desc: '180° heated saltwater infinity edge overlooking the North Lagoon, framed by Burmese teakwood loungers.',
+        pan: 25
+      },
+      suite: {
+        title: 'Master Ocean Suite',
+        desc: 'King sanctuary with midnight-toned marble, bespoke brass filigree, and retractable oceanfront glass.',
+        pan: 50
+      },
+      spa: {
+        title: 'Private Spa Bath',
+        desc: 'Open-air sunken limestone soaking tub with aromatherapy botanicals and outdoor rain shower.',
+        pan: 75
+      }
+    };
+
+    if (openBtn && modal) {
+      openBtn.addEventListener('click', function () {
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      });
+    }
+
+    if (closeBtn && modal) {
+      closeBtn.addEventListener('click', function () {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      });
+    }
+
+    if (panLeftBtn && viewport) {
+      panLeftBtn.addEventListener('click', function () {
+        panX = Math.max(0, panX - 15);
+        viewport.style.backgroundPosition = panX + '% 50%';
+      });
+    }
+
+    if (panRightBtn && viewport) {
+      panRightBtn.addEventListener('click', function () {
+        panX = Math.min(100, panX + 15);
+        viewport.style.backgroundPosition = panX + '% 50%';
+      });
+    }
+
+    hotspotPins.forEach(function (pin) {
+      pin.addEventListener('click', function () {
+        const key = pin.getAttribute('data-hotspot');
+        const data = hotspots[key];
+        if (!data) return;
+
+        panX = data.pan;
+        if (viewport) viewport.style.backgroundPosition = panX + '% 50%';
+        if (hotspotTitle) hotspotTitle.textContent = data.title;
+        if (hotspotDesc) hotspotDesc.textContent = data.desc;
+
+        hotspotPins.forEach(function (p) {
+          p.classList.remove('bg-primary', 'text-on-primary');
+          p.classList.add('bg-surface-container-low/90', 'text-on-surface');
+        });
+        pin.classList.add('bg-primary', 'text-on-primary');
+        pin.classList.remove('bg-surface-container-low/90', 'text-on-surface');
+      });
+    });
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-lowest/85 backdrop-blur-2xl shadow-[0_-8px_32px_rgba(0,0,0,0.7)]" data-active-classes="text-primary font-semibold"><div class="flex justify-between items-center h-20 px-space-sm max-w-md mx-auto"><a class="flex flex-col items-center justify-center gap-1 min-w-[56px] min-h-[44px] py-1 text-on-surface-variant hover:text-on-surface transition-all duration-300" data-path="resort-portal" href="#"><span class="material-symbols-outlined text-[24px]">hotel_class</span><span class="font-label-sm text-label-sm tracking-wider uppercase">Home</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[56px] min-h-[44px] py-1 text-on-surface-variant hover:text-on-surface transition-all duration-300" data-path="suites-and-reservations" href="#"><span class="material-symbols-outlined text-[24px]">calendar_month</span><span class="font-label-sm text-label-sm tracking-wider uppercase">Bookings</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[56px] min-h-[44px] py-1 text-on-surface-variant hover:text-on-surface transition-all duration-300" data-path="gourmet-dining" href="#"><span class="material-symbols-outlined text-[24px]">restaurant</span><span class="font-label-sm text-label-sm tracking-wider uppercase">Dining</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[56px] min-h-[44px] py-1 text-on-surface-variant hover:text-on-surface transition-all duration-300" data-path="order-status-live" href="#"><span class="material-symbols-outlined text-[24px]">room_service</span><span class="font-label-sm text-label-sm tracking-wider uppercase">Status</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[56px] min-h-[44px] py-1 text-on-surface-variant hover:text-on-surface transition-all duration-300" data-path="butler-and-membership" href="#"><span class="material-symbols-outlined text-[24px]">concierge</span><span class="font-label-sm text-label-sm tracking-wider uppercase">Account</span></a></div></nav></body></html>

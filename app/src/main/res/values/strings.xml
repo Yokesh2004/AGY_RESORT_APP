@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">AGY Resort</string>
+    <string name="resort_location">Goa / Bali</string>
+    <string name="sanctuary_tagline">Sanctuary of Serenity</string>
+    <string name="welcome_guest">Welcome, Lord Sterling</string>
+    <string name="tier_badge">Emerald Elite</string>
+    <string name="toggle_book_suite">Book A Suite</string>
+    <string name="toggle_order_dining">Order Dining</string>
+    <string name="check_availability">Check Sanctuary Availability</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_bookings">Bookings</string>
+    <string name="nav_dining">Dining</string>
+    <string name="nav_status">Status</string>
+    <string name="nav_account">Account</string>
+    <string name="virtual_tour_360">360° Virtual Tour</string>
+    <string name="book_suite">Book Suite</string>
+    <string name="confirm_reservation">Confirm Reservation &amp; Lock Villa</string>
+    <string name="view_order">View Order</string>
+    <string name="request_table_placement">Request Dining Table Placement</string>
+    <string name="tap_key">Tap Key</string>
+    <string name="call_butler">Call Butler</string>
+    <string name="direct_chat">Direct Chat</string>
+</resources>

@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-primary": "#3c2f00", "surface-tint": "#e9c349", "on-tertiary": "#571e00", "inverse-surface": "#dfe4e0", "surface-container": "#1c211f", "surface-container-lowest": "#0a0f0d", "primary-container": "#d4af37", "on-secondary-fixed-variant": "#314c42", "surface-variant": "#313633", "inverse-primary": "#735c00", "outline-variant": "#4d4635", "primary-fixed-dim": "#e9c349", "error": "#ffb4ab", "tertiary-fixed-dim": "#ffb595", "tertiary-container": "#ff996a", "secondary-fixed": "#cbe9db", "background": "#0f1412", "outline": "#99907c", "on-secondary-fixed": "#042017", "on-primary-fixed": "#241a00", "primary-fixed": "#ffe088", "surface-container-highest": "#313633", "on-tertiary-container": "#792d00", "on-primary-fixed-variant": "#574500", "secondary": "#afcdbf", "surface-dim": "#0f1412", "surface-container-low": "#181d1b", "on-tertiary-fixed": "#360f00", "on-surface": "#dfe4e0", "on-secondary": "#1a352c", "secondary-fixed-dim": "#afcdbf", "tertiary": "#ffc1a6", "surface-container-high": "#262b29", "surface-bright": "#353a38", "surface": "#0f1412", "error-container": "#93000a", "on-secondary-container": "#a4c2b5", "on-tertiary-fixed-variant": "#7c2e00", "tertiary-fixed": "#ffdbcd", "on-background": "#dfe4e0", "inverse-on-surface": "#2c322f", "on-primary-container": "#554300", "primary": "#f2ca50", "on-error": "#690005", "on-surface-variant": "#d0c5af", "secondary-container": "#365146", "on-error-container": "#ffdad6" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-xs": "0.25rem", "space-sm": "0.5rem", "space-xl": "2.5rem", "gutter": "1rem", "space-md": "1rem", "margin": "1.5rem", "gutter-mobile": "0.75rem", "margin-mobile": "1.25rem", "space-lg": "1.5rem" }, fontFamily: { "headline-lg": ["Playfair Display"], "display-lg-mobile": ["Playfair Display"], "label-sm": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "display-lg": ["Playfair Display"], "label-lg": ["Plus Jakarta Sans"], "headline-md": ["Playfair Display"], "label-md": ["Plus Jakarta Sans"], "headline-sm": ["Playfair Display"], "body-sm": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"] }, fontSize: { "headline-lg": ["32px", { lineHeight: "40px", letterSpacing: "-0.01em", fontWeight: "600" }], "display-lg-mobile": ["36px", { lineHeight: "44px", letterSpacing: "-0.01em", fontWeight: "600" }], "label-sm": ["10px", { lineHeight: "14px", letterSpacing: "0.12em", fontWeight: "700" }], "body-lg": ["16px", { lineHeight: "26px", letterSpacing: "0.01em", fontWeight: "400" }], "display-lg": ["48px", { lineHeight: "56px", letterSpacing: "-0.02em", fontWeight: "600" }], "label-lg": ["14px", { lineHeight: "20px", letterSpacing: "0.06em", fontWeight: "600" }], "headline-md": ["26px", { lineHeight: "34px", letterSpacing: "0em", fontWeight: "500" }], "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.08em", fontWeight: "600" }], "headline-sm": ["20px", { lineHeight: "28px", letterSpacing: "0.01em", fontWeight: "500" }], "body-sm": ["12px", { lineHeight: "18px", letterSpacing: "0.01em", fontWeight: "400" }], "body-md": ["14px", { lineHeight: "22px", letterSpacing: "0em", fontWeight: "400" }] } } } }</script><style>@layer base{html,body{width:100vw;min-height:100%;margin:0;padding:0;background-color:#0f1412;color:#dfe4e0;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface-container-low/85 backdrop-blur-xl shadow-[0_4px_24px_rgba(0,0,0,0.45)]"><div class="h-20 px-margin-mobile flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><img alt="AGY Resort 5-Star Crest Logo" class="h-8 w-auto object-contain shrink-0" src="https://lh3.googleusercontent.com/aida/ALJJyrDIpg8zH2NbeHEG1Fuvc9cJ83xBt59m4t8MTELQLpVzhCfSTcQuswhjlEFy7j67fu78oYcuex8rXnO0FrxyNxGmdrLxhK_wpNf_LSN2wQ6HAnkxrCdGvoC9bIyzW13QoUvLigEZWnHpYflQaC-YOJB_lVGhHouEEYd82LEVJB-3emkTMHz5u6_7cHc5yYTnoZJiWaVZVlxviJL-nsBcV0BGa9_5sJ2_y2FEbkZTVLA"/><div class="flex flex-col min-w-0"><span class="font-headline-sm text-headline-sm text-primary tracking-wide leading-none truncate">AGY Resort</span><div class="inline-flex items-center gap-1 bg-surface-container/90 px-2 py-0.5 rounded-full mt-1 w-max"><span class="material-symbols-outlined text-primary text-[12px] leading-none shrink-0">location_on</span><span class="font-label-sm text-label-sm text-on-surface-variant truncate uppercase">Goa / Bali</span></div></div></div><div class="flex items-center gap-space-xs shrink-0"><span class="sr-only">Gourmet Dining</span><button aria-label="Notifications" class="relative w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-primary shadow-[0_0_8px_rgba(242,202,80,0.8)]"></span></button><button aria-label="VIP Guest Profile" class="relative p-0.5 rounded-full ring-1 ring-primary/40 hover:ring-primary transition-all ml-1"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKpOGh1IPr2HV5Xte9ZKdBbuX4pQLtu0SQu-PaFf1n2S-hEggg3HxI4Zi9mkU3DPd5GI88LMwtAE44odkFu_rEy5YaO22UpAo0xtzr-E9nmpy0RqIECLzUatMQ7DxcyFAqAWtOoMvPXc4w0ph4x5PwZIWEqG7XJ5S6MOhyX7cSZIt2HSoPHb0Kpn-NGjIhMiuZxpD_1rOJHwhuDvlMv7lDu37-vuZJCe0bEUUck3k"/></button></div></div></header><main class="flex-1 flex flex-col relative w-full pt-20 pb-28 bg-surface"><div class="flex flex-col w-full px-margin-mobile pb-8 space-y-6">
+<!-- Culinary Express Hero Visual Banner -->
+<section class="relative w-full rounded-xl overflow-hidden shadow-2xl bg-surface-container-low">
+<div class="bg-cover bg-center w-full h-56 relative flex flex-col justify-end p-5" data-alt="Michelin star gourmet presentation on a deep dark slate plate, succulent grilled meat drizzled with rich jus and garnished with microgreens and edible gold leaf, soft atmospheric warm candlelight in an ultra-luxurious dark emerald resort dining room, editorial food photography" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuByRuQkvBXycXYfa1OGDeS_q7-lMQ-WMI8YIZwLY_pg8wGauVU7LGL7toR5zkceNQmbso6mP49SZnZAA27ZABj8mtzBLAGY7RkR6WAKR_345eo_6AoAPxAHnmGZrGu8OZ9BePS1vYo3cl2EyhH70Fsl1XXqGmbFMWlk2RKDkkJTXd-jNuosZLzAV-b-Y9t2diU_SfhbLFmrVrpG-CA6ExC09sSfTPApn0p74uzu2kU')">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/60 to-transparent"></div>
+<!-- Top floating shimmering badge -->
+<div class="absolute top-4 left-4 right-4 flex items-center justify-between pointer-events-none">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-lowest/80 backdrop-blur-md shadow-md">
+<span class="material-symbols-outlined text-primary text-[14px] leading-none" style="font-variation-settings: 'FILL' 1;">stars</span>
+<span class="font-label-sm text-label-sm text-primary tracking-wider uppercase">AGY Epicurean Atelier</span>
+</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary-container/90 text-on-secondary-container backdrop-blur-sm">
+<span class="material-symbols-outlined text-[12px] leading-none">bolt</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Fast Track</span>
+</span>
+</div>
+<!-- Hero copy -->
+<div class="relative z-10 space-y-1.5">
+<div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full bg-surface-container-high/80 backdrop-blur-sm w-max">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+<p class="font-label-sm text-label-sm text-primary-fixed uppercase tracking-wider">24/7 Butler &amp; Express Delivery</p>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface leading-tight">Gourmet Dining</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1">Curated by Master Chefs for your in-suite indulgence.</p>
+</div>
+</div>
+</section>
+<!-- Interactive Destination Selector & Delivery Mode -->
+<section class="w-full bg-surface-container rounded-xl p-4 shadow-xl space-y-3.5">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Destination</span>
+<span class="font-label-sm text-label-sm text-primary flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">timer</span>
+<span>32 mins • Hot Sealed</span>
+</span>
+</div>
+<!-- Segmented Toggle -->
+<div class="grid grid-cols-2 p-1 bg-surface-container-lowest rounded-lg gap-1">
+<button class="py-2 px-3 rounded text-center transition-all duration-200 bg-surface-container-high text-primary shadow-sm flex items-center justify-center gap-1.5" id="tab-room" onclick="selectDeliveryTab('room')">
+<span class="material-symbols-outlined text-[18px]">bed</span>
+<span class="font-label-md text-label-md">Deliver to Room</span>
+</button>
+<button class="py-2 px-3 rounded text-center transition-all duration-200 text-on-surface-variant hover:text-on-surface flex items-center justify-center gap-1.5" id="tab-outside" onclick="selectDeliveryTab('outside')">
+<span class="material-symbols-outlined text-[18px]">near_me</span>
+<span class="font-label-md text-label-md">Outside Address</span>
+</button>
+</div>
+<!-- Room Selection View -->
+<div class="flex items-center justify-between bg-surface-container-low px-3.5 py-2.5 rounded-lg" id="view-room">
+<div class="flex items-center gap-2.5 min-w-0">
+<div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-[18px]">meeting_room</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-on-surface truncate">Villa 108 • Royal Ocean Sanctuary</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">North Pavilion Wing • Direct Butler Plating</span>
+</div>
+</div>
+<button class="px-2 py-1 rounded bg-surface-container-highest text-on-surface font-label-sm text-label-sm shrink-0 hover:text-primary transition-colors">
+        Change
+      </button>
+</div>
+<!-- Outside Address View (Hidden by default) -->
+<div class="hidden flex-col gap-2" id="view-outside">
+<div class="flex items-center gap-2 bg-surface-container-low px-3 py-2 rounded-lg">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0">search</span>
+<input class="bg-transparent font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none w-full" placeholder="Enter villa, gate or PIN lookup..." type="text"/>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container text-secondary shrink-0">Live GPS</span>
+</div>
+</div>
+</section>
+<!-- Categories Horizontal Carousel -->
+<section class="space-y-2">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Artisanal Menus</h3>
+<span class="font-label-sm text-label-sm text-primary tracking-wider uppercase">Swipe • 6 Categories</span>
+</div>
+<div class="flex gap-2.5 overflow-x-auto pb-1 scrollbar-none -mx-margin-mobile px-margin-mobile">
+<button class="shrink-0 flex items-center gap-2 px-3.5 py-2 rounded-full bg-primary text-on-primary shadow-lg font-label-md text-label-md">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">award_star</span>
+<span>Chef Specials</span>
+</button>
+<button class="shrink-0 flex items-center gap-2 px-3.5 py-2 rounded-full bg-surface-container text-on-surface hover:text-primary shadow-sm font-label-md text-label-md transition-colors">
+<span class="material-symbols-outlined text-[16px]">dinner_dining</span>
+<span>Royal Biryani &amp; Tandoor</span>
+</button>
+<button class="shrink-0 flex items-center gap-2 px-3.5 py-2 rounded-full bg-surface-container text-on-surface hover:text-primary shadow-sm font-label-md text-label-md transition-colors">
+<span class="material-symbols-outlined text-[16px]">local_pizza</span>
+<span>Artisanal Italian</span>
+</button>
+<button class="shrink-0 flex items-center gap-2 px-3.5 py-2 rounded-full bg-surface-container text-on-surface hover:text-primary shadow-sm font-label-md text-label-md transition-colors">
+<span class="material-symbols-outlined text-[16px]">set_meal</span>
+<span>Coastal Seafood</span>
+</button>
+<button class="shrink-0 flex items-center gap-2 px-3.5 py-2 rounded-full bg-surface-container text-on-surface hover:text-primary shadow-sm font-label-md text-label-md transition-colors">
+<span class="material-symbols-outlined text-[16px]">wine_bar</span>
+<span>Craft Mocktails &amp; Cellar</span>
+</button>
+<button class="shrink-0 flex items-center gap-2 px-3.5 py-2 rounded-full bg-surface-container text-on-surface hover:text-primary shadow-sm font-label-md text-label-md transition-colors">
+<span class="material-symbols-outlined text-[16px]">spa</span>
+<span>Healthy &amp; Organic</span>
+</button>
+</div>
+</section>
+<!-- Double-Grid Food Cards -->
+<section class="space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-1.5 h-4 rounded-full bg-primary"></span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Signature Selections</h3>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">À La Carte</span>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<!-- Dish 1: Royal Dum Gosht Biryani -->
+<article class="flex flex-col bg-surface-container rounded-xl overflow-hidden shadow-lg group">
+<div class="relative w-full h-36 bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Traditional luxury royal slow-cooked mutton biryani served in an artisanal blackened clay handi with gilded edges, topped with saffron strands, caramelised onions, fresh mint sprigs, and edible silver foil on an elegant dark table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtTXz4gfixhpmXQZZp--isC53654xdwCkPIa7BEqC3VNXYtNcnMbavBkVOTBm6P9LA1FNWIoaxjtKkkIwQ4p0CVbMwOZspOIbOIL6vUeuii8fkKpKFyu45sXhhEnDbF9a8vbXU9uSd5KkGAgG28HJi8PlKu-7v1DuUKJLG3lJXFd66h89GxvHNcXoioGMziakPV4Jo1NCiwrwLE_WnWvmjlmMLU9OZrojSt4U_smA"/>
+<span class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm shadow-md">
+            Signature
+          </span>
+<div class="absolute bottom-2 right-2 flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-surface-container-lowest/80 backdrop-blur-sm">
+<span class="material-symbols-outlined text-primary text-[12px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm text-on-surface">4.95</span>
+</div>
+</div>
+<div class="p-3 flex flex-col flex-1 justify-between space-y-2">
+<div class="space-y-1">
+<h4 class="font-headline-sm text-[16px] leading-5 text-on-surface line-clamp-1">Royal Dum Biryani</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Slow-cooked handi, aged saffron &amp; genuine silver leaf.</p>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-headline-sm text-[18px] text-primary">$42</span>
+<button aria-label="Add Royal Dum Biryani to order" class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center shadow-md active:scale-95 transition-all hover:bg-primary" onclick="handleAddToCart(this, 'Royal Dum Biryani', 42)">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Dish 2: Pan-Seared Chilean Seabass -->
+<article class="flex flex-col bg-surface-container rounded-xl overflow-hidden shadow-lg group">
+<div class="relative w-full h-36 bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Golden crisp pan-seared Chilean seabass fillet rested upon vibrant green asparagus puree, topped with royal osetra caviar pearls, micro cilantro, and subtle truffle drizzle, fine dining dark mood photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYTHYLDZKqIW5sn88OfFs7fbNB5PIerL3C1ifaQD54oVG518aV5_p6gbra6gXwO6KcheOuv0LAFyQ7TP5nM_oIPJU38dr0OTpmntBEE2qMLPyOMikYKsl2ddmS_kVoFfHoQ_lKLZtrV_erywHWg-ver5B4P3Yv_57EVVtg0eRiciiHCjQRy3TfxC9tjnSl96NPi-K0loKdPESUU3tXr0iaZsqPImTqUchetMgMfRY"/>
+<span class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm shadow-md">
+            Wild Catch
+          </span>
+<div class="absolute bottom-2 right-2 flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-surface-container-lowest/80 backdrop-blur-sm">
+<span class="material-symbols-outlined text-primary text-[12px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm text-on-surface">4.90</span>
+</div>
+</div>
+<div class="p-3 flex flex-col flex-1 justify-between space-y-2">
+<div class="space-y-1">
+<h4 class="font-headline-sm text-[16px] leading-5 text-on-surface line-clamp-1">Chilean Seabass</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Truffle asparagus velvet emulsion with royal caviar.</p>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-headline-sm text-[18px] text-primary">$58</span>
+<button aria-label="Add Chilean Seabass to order" class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center shadow-md active:scale-95 transition-all hover:bg-primary" onclick="handleAddToCart(this, 'Chilean Seabass', 58)">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Dish 3: Smoked Saffron Risotto -->
+<article class="flex flex-col bg-surface-container rounded-xl overflow-hidden shadow-lg group">
+<div class="relative w-full h-36 bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Vibrant golden saffron carnaroli risotto adorned with seared wild morel mushrooms, delicate shavings of aged Parmigiano Reggiano, and floating flakes of 24 karat edible gold leaf in a dark artisan porcelain bowl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-0_sdx2-eoKpMKK9wPqqd4rQnZdI78oEmYdevaTrpQUtIq4524ob2nsgPiw4801QZsjnLmXzJurIIk-LgbnYnj8L0J35SaJ_iSfgyp0s-O23Mw3dfdqWsGcgXt2ixajbpnWTWQWEjRir1o1ZR9wguMyjZLDa5xoGYnmUklgG48kz--AS5TI85EUK5kiPe33hapXZ5GSwSBDpm9Qg1vvDGJ9VKt7gtB_NQdAvA5jQ"/>
+<span class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-label-sm shadow-md">
+            Vegetarian
+          </span>
+<div class="absolute bottom-2 right-2 flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-surface-container-lowest/80 backdrop-blur-sm">
+<span class="material-symbols-outlined text-primary text-[12px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm text-on-surface">4.88</span>
+</div>
+</div>
+<div class="p-3 flex flex-col flex-1 justify-between space-y-2">
+<div class="space-y-1">
+<h4 class="font-headline-sm text-[16px] leading-5 text-on-surface line-clamp-1">Saffron Risotto</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Wild foraged morels, parmesan cream &amp; 24k gold leaf.</p>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-headline-sm text-[18px] text-primary">$36</span>
+<button aria-label="Add Saffron Risotto to order" class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center shadow-md active:scale-95 transition-all hover:bg-primary" onclick="handleAddToCart(this, 'Saffron Risotto', 36)">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Dish 4: Artisanal Smoked Old Fashioned Mocktail -->
+<article class="flex flex-col bg-surface-container rounded-xl overflow-hidden shadow-lg group">
+<div class="relative w-full h-36 bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Artisanal non-alcoholic cocktail served in a heavy crystal tumbler with a clear hand-cut ice diamond, aromatic cedarwood smoke swirling out, charred orange wheel garnish and aromatic star anise against a moody bar background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpvDC7ECFLC0GuYY-4FSoWOdJlXE5EXk62G5ySOuCqu6fjaUbyxE9KIUXfTOD39TFwE4Qi4M0AcRxtsHs8qrq6w0X1EUthKkALj5eQ3Bp77jelcqRUi-WdqSHLSQsrQfXC3b0ceicQhbiEbesOJ1muLldeDQ6gYaAt57_kom2hliPIRYvVs2WmkvoqK2tEI0OL0Sh-rBibFvNnGIiwJ-SOBD02MEEAf2QRStY0qRE"/>
+<span class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-tertiary-container text-on-tertiary font-label-sm text-label-sm shadow-md">
+            Artisan Craft
+          </span>
+<div class="absolute bottom-2 right-2 flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-surface-container-lowest/80 backdrop-blur-sm">
+<span class="material-symbols-outlined text-primary text-[12px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm text-on-surface">4.90</span>
+</div>
+</div>
+<div class="p-3 flex flex-col flex-1 justify-between space-y-2">
+<div class="space-y-1">
+<h4 class="font-headline-sm text-[16px] leading-5 text-on-surface line-clamp-1">Smoked Old Fashioned</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Smoked cinnamon infusion, aromatic bitters &amp; orange.</p>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-headline-sm text-[18px] text-primary">$22</span>
+<button aria-label="Add Smoked Old Fashioned to order" class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center shadow-md active:scale-95 transition-all hover:bg-primary" onclick="handleAddToCart(this, 'Smoked Old Fashioned', 22)">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- Chef's Note Card -->
+<section class="bg-surface-container-high rounded-xl p-4 flex items-start gap-3 shadow-md">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-[22px]">room_service</span>
+</div>
+<div class="space-y-0.5 min-w-0">
+<h5 class="font-headline-sm text-[15px] text-on-surface">Direct Silverware Service</h5>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Your private butler arrives in formal attire with heated cloches, customized table setting, and estate wine pairings upon request.</p>
+</div>
+</section>
+<!-- Floating Active Order Drawer Pinned Above Navigation -->
+<aside class="sticky bottom-3 z-30 w-full bg-surface-container-highest/95 backdrop-blur-xl rounded-full p-2 pl-4 shadow-2xl flex items-center justify-between gap-3" id="order-drawer">
+<div class="flex items-center gap-2.5 min-w-0">
+<div class="relative w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-[18px]">shopping_bag</span>
+<span class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-primary text-on-primary text-[9px] font-bold flex items-center justify-center" id="cart-count-badge">2</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-on-surface truncate" id="cart-summary-text">2 Items Selected</span>
+<span class="font-headline-sm text-[16px] leading-tight text-primary" id="cart-total-price">$78.00</span>
+</div>
+</div>
+<button class="px-5 py-2.5 rounded-full bg-primary text-on-primary font-label-md text-label-md tracking-wider uppercase shadow-lg active:scale-95 transition-all flex items-center gap-1.5 shrink-0" onclick="handleViewOrder()">
+<span>View Order</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</aside>
+</div>
+<script>
+  let cartCount = 2;
+  let cartTotal = 78;
+
+  function selectDeliveryTab(mode) {
+    const roomTab = document.getElementById('tab-room');
+    const outsideTab = document.getElementById('tab-outside');
+    const roomView = document.getElementById('view-room');
+    const outsideView = document.getElementById('view-outside');
+
+    if (mode === 'room') {
+      roomTab.className = 'py-2 px-3 rounded text-center transition-all duration-200 bg-surface-container-high text-primary shadow-sm flex items-center justify-center gap-1.5';
+      outsideTab.className = 'py-2 px-3 rounded text-center transition-all duration-200 text-on-surface-variant hover:text-on-surface flex items-center justify-center gap-1.5';
+      roomView.classList.remove('hidden');
+      outsideView.classList.add('hidden');
+    } else {
+      outsideTab.className = 'py-2 px-3 rounded text-center transition-all duration-200 bg-surface-container-high text-primary shadow-sm flex items-center justify-center gap-1.5';
+      roomTab.className = 'py-2 px-3 rounded text-center transition-all duration-200 text-on-surface-variant hover:text-on-surface flex items-center justify-center gap-1.5';
+      outsideView.classList.remove('hidden');
+      roomView.classList.add('hidden');
+    }
+  }
+
+  function handleAddToCart(btn, itemName, price) {
+    cartCount += 1;
+    cartTotal += price;
+
+    const countBadge = document.getElementById('cart-count-badge');
+    const summaryText = document.getElementById('cart-summary-text');
+    const totalText = document.getElementById('cart-total-price');
+
+    if (countBadge) countBadge.innerText = cartCount;
+    if (summaryText) summaryText.innerText = `${cartCount} Items Selected`;
+    if (totalText) totalText.innerText = `$${cartTotal.toFixed(2)}`;
+
+    // Quick visual button pulse
+    btn.classList.add('scale-125');
+    setTimeout(() => {
+      btn.classList.remove('scale-125');
+    }, 200);
+  }
+
+  function handleViewOrder() {
+    const drawer = document.getElementById('order-drawer');
+    if (drawer) {
+      drawer.classList.add('scale-[0.98]');
+      setTimeout(() => drawer.classList.remove('scale-[0.98]'), 150);
+    }
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-lowest/85 backdrop-blur-2xl shadow-[0_-8px_32px_rgba(0,0,0,0.7)]" data-active-classes="text-primary font-semibold"><div class="flex justify-between items-center h-20 px-space-sm max-w-md mx-auto"><a class="flex flex-col items-center justify-center gap-1 min-w-[56px] min-h-[44px] py-1 text-on-surface-variant hover:text-on-surface transition-all duration-300" data-path="resort-portal" href="#"><span class="material-symbols-outlined text-[24px]">hotel_class</span><span class="font-label-sm text-label-sm tracking-wider uppercase">Home</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[56px] min-h-[44px] py-1 text-on-surface-variant hover:text-on-surface transition-all duration-300" data-path="suites-and-reservations" href="#"><span class="material-symbols-outlined text-[24px]">calendar_month</span><span class="font-label-sm text-label-sm tracking-wider uppercase">Bookings</span></a><a aria-current="page" class="flex flex-col items-center justify-center gap-1 min-w-[56px] min-h-[44px] py-1 transition-all duration-300 text-primary font-semibold" data-path="gourmet-dining" href="#"><span class="material-symbols-outlined text-[24px]">restaurant</span><span class="font-label-sm text-label-sm tracking-wider uppercase">Dining</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[56px] min-h-[44px] py-1 text-on-surface-variant hover:text-on-surface transition-all duration-300" data-path="order-status-live" href="#"><span class="material-symbols-outlined text-[24px]">room_service</span><span class="font-label-sm text-label-sm tracking-wider uppercase">Status</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[56px] min-h-[44px] py-1 text-on-surface-variant hover:text-on-surface transition-all duration-300" data-path="butler-and-membership" href="#"><span class="material-symbols-outlined text-[24px]">concierge</span><span class="font-label-sm text-label-sm tracking-wider uppercase">Account</span></a></div></nav></body></html>

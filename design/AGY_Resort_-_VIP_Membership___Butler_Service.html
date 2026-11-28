@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-primary": "#3c2f00", "surface-tint": "#e9c349", "on-tertiary": "#571e00", "inverse-surface": "#dfe4e0", "surface-container": "#1c211f", "surface-container-lowest": "#0a0f0d", "primary-container": "#d4af37", "on-secondary-fixed-variant": "#314c42", "surface-variant": "#313633", "inverse-primary": "#735c00", "outline-variant": "#4d4635", "primary-fixed-dim": "#e9c349", "error": "#ffb4ab", "tertiary-fixed-dim": "#ffb595", "tertiary-container": "#ff996a", "secondary-fixed": "#cbe9db", "background": "#0f1412", "outline": "#99907c", "on-secondary-fixed": "#042017", "on-primary-fixed": "#241a00", "primary-fixed": "#ffe088", "surface-container-highest": "#313633", "on-tertiary-container": "#792d00", "on-primary-fixed-variant": "#574500", "secondary": "#afcdbf", "surface-dim": "#0f1412", "surface-container-low": "#181d1b", "on-tertiary-fixed": "#360f00", "on-surface": "#dfe4e0", "on-secondary": "#1a352c", "secondary-fixed-dim": "#afcdbf", "tertiary": "#ffc1a6", "surface-container-high": "#262b29", "surface-bright": "#353a38", "surface": "#0f1412", "error-container": "#93000a", "on-secondary-container": "#a4c2b5", "on-tertiary-fixed-variant": "#7c2e00", "tertiary-fixed": "#ffdbcd", "on-background": "#dfe4e0", "inverse-on-surface": "#2c322f", "on-primary-container": "#554300", "primary": "#f2ca50", "on-error": "#690005", "on-surface-variant": "#d0c5af", "secondary-container": "#365146", "on-error-container": "#ffdad6" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-xs": "0.25rem", "space-sm": "0.5rem", "space-xl": "2.5rem", "gutter": "1rem", "space-md": "1rem", "margin": "1.5rem", "gutter-mobile": "0.75rem", "margin-mobile": "1.25rem", "space-lg": "1.5rem" }, fontFamily: { "headline-lg": ["Playfair Display"], "display-lg-mobile": ["Playfair Display"], "label-sm": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "display-lg": ["Playfair Display"], "label-lg": ["Plus Jakarta Sans"], "headline-md": ["Playfair Display"], "label-md": ["Plus Jakarta Sans"], "headline-sm": ["Playfair Display"], "body-sm": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"] }, fontSize: { "headline-lg": ["32px", { lineHeight: "40px", letterSpacing: "-0.01em", fontWeight: "600" }], "display-lg-mobile": ["36px", { lineHeight: "44px", letterSpacing: "-0.01em", fontWeight: "600" }], "label-sm": ["10px", { lineHeight: "14px", letterSpacing: "0.12em", fontWeight: "700" }], "body-lg": ["16px", { lineHeight: "26px", letterSpacing: "0.01em", fontWeight: "400" }], "display-lg": ["48px", { lineHeight: "56px", letterSpacing: "-0.02em", fontWeight: "600" }], "label-lg": ["14px", { lineHeight: "20px", letterSpacing: "0.06em", fontWeight: "600" }], "headline-md": ["26px", { lineHeight: "34px", letterSpacing: "0em", fontWeight: "500" }], "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.08em", fontWeight: "600" }], "headline-sm": ["20px", { lineHeight: "28px", letterSpacing: "0.01em", fontWeight: "500" }], "body-sm": ["12px", { lineHeight: "18px", letterSpacing: "0.01em", fontWeight: "400" }], "body-md": ["14px", { lineHeight: "22px", letterSpacing: "0em", fontWeight: "400" }] } } } }</script><style>@layer base{html,body{width:100vw;min-height:100%;margin:0;padding:0;background-color:#0f1412;color:#dfe4e0;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface-container-low/85 backdrop-blur-xl shadow-[0_4px_24px_rgba(0,0,0,0.45)]"><div class="h-20 px-margin-mobile flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><img alt="AGY Resort 5-Star Crest Logo" class="h-8 w-auto object-contain shrink-0" src="https://lh3.googleusercontent.com/aida/ALJJyrDIpg8zH2NbeHEG1Fuvc9cJ83xBt59m4t8MTELQLpVzhCfSTcQuswhjlEFy7j67fu78oYcuex8rXnO0FrxyNxGmdrLxhK_wpNf_LSN2wQ6HAnkxrCdGvoC9bIyzW13QoUvLigEZWnHpYflQaC-YOJB_lVGhHouEEYd82LEVJB-3emkTMHz5u6_7cHc5yYTnoZJiWaVZVlxviJL-nsBcV0BGa9_5sJ2_y2FEbkZTVLA"/><div class="flex flex-col min-w-0"><span class="font-headline-sm text-headline-sm text-primary tracking-wide leading-none truncate">AGY Resort</span><div class="inline-flex items-center gap-1 bg-surface-container/90 px-2 py-0.5 rounded-full mt-1 w-max"><span class="material-symbols-outlined text-primary text-[12px] leading-none shrink-0">location_on</span><span class="font-label-sm text-label-sm text-on-surface-variant truncate uppercase">Goa / Bali</span></div></div></div><div class="flex items-center gap-space-xs shrink-0"><span class="sr-only">Butler And Membership</span><button aria-label="Notifications" class="relative w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-primary shadow-[0_0_8px_rgba(242,202,80,0.8)]"></span></button><button aria-label="VIP Guest Profile" class="relative p-0.5 rounded-full ring-1 ring-primary/40 hover:ring-primary transition-all ml-1"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKpOGh1IPr2HV5Xte9ZKdBbuX4pQLtu0SQu-PaFf1n2S-hEggg3HxI4Zi9mkU3DPd5GI88LMwtAE44odkFu_rEy5YaO22UpAo0xtzr-E9nmpy0RqIECLzUatMQ7DxcyFAqAWtOoMvPXc4w0ph4x5PwZIWEqG7XJ5S6MOhyX7cSZIt2HSoPHb0Kpn-NGjIhMiuZxpD_1rOJHwhuDvlMv7lDu37-vuZJCe0bEUUck3k"/></button></div></div></header><main class="flex-1 flex flex-col relative w-full pt-20 pb-28 bg-surface"><div class="flex flex-col w-full px-margin-mobile pb-space-xl gap-space-lg select-none">
+<!-- Active Stay & Key Header Card -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-high p-space-md shadow-xl">
+<div class="absolute -right-12 -top-12 w-40 h-40 rounded-full bg-primary/10 blur-3xl pointer-events-none"></div>
+<div class="flex items-center justify-between gap-space-sm mb-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="inline-flex w-2.5 h-2.5 rounded-full bg-primary animate-pulse shadow-[0_0_10px_#f2ca50]"></span>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">Active Villa Stay</span>
+</div>
+<div class="px-2 py-0.5 rounded-full bg-surface-container-lowest text-on-surface-variant font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-primary">schedule</span>
+<span>Checkout: 3 Days</span>
+</div>
+</div>
+<div class="flex items-start justify-between gap-space-md">
+<div class="min-w-0">
+<h2 class="font-headline-sm text-headline-sm text-on-surface truncate">Presidential Oceanfront Villa 108</h2>
+<p class="font-body-sm text-body-sm text-secondary mt-0.5">North Lagoon Sanctuary • Private Heated Pool</p>
+</div>
+</div>
+<!-- Digital Key Tap Strip -->
+<div class="mt-space-md pt-space-sm bg-surface-container-lowest/80 rounded-lg p-space-sm flex items-center justify-between shadow-inner">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary relative">
+<span class="material-symbols-outlined text-[20px]">nfc</span>
+<span class="absolute inset-0 rounded-full animate-ping bg-primary/20"></span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Digital Suite Key</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Hold near door lock to unlock</span>
+</div>
+</div>
+<button class="px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-label-md text-label-md font-bold uppercase tracking-wider flex items-center gap-1 shadow-[0_0_16px_rgba(242,202,80,0.35)] active:scale-95 transition-transform" id="unlock-btn">
+<span class="material-symbols-outlined text-[16px]">lock_open</span>
+<span>Tap Key</span>
+</button>
+</div>
+</div>
+<!-- Digital Luxury Sovereign Membership Card (3D Glassmorphic) -->
+<div class="relative w-full rounded-2xl bg-gradient-to-br from-surface-container-highest via-surface-container to-surface-container-lowest p-6 shadow-[0_16px_40px_rgba(0,0,0,0.85),0_0_24px_rgba(212,175,55,0.12)] overflow-hidden">
+<!-- Hologram & Gilded Shimmer Gradients -->
+<div class="absolute inset-0 bg-gradient-to-tr from-primary/10 via-transparent to-tertiary-container/15 pointer-events-none"></div>
+<div class="absolute -bottom-16 -right-16 w-56 h-56 rounded-full bg-primary/15 blur-2xl pointer-events-none"></div>
+<!-- Top Card Strip -->
+<div class="relative z-10 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-9 h-9 rounded-full bg-surface-container-lowest flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-primary text-[20px]" style="font-variation-settings: 'FILL' 1;">hotel_class</span>
+</div>
+<div>
+<span class="font-headline-sm text-headline-sm text-primary tracking-wider uppercase block leading-tight">AGY Sovereign</span>
+<span class="font-label-sm text-label-sm text-secondary tracking-widest uppercase">Black Diamond Tier</span>
+</div>
+</div>
+<div class="px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-primary font-label-sm text-label-sm tracking-widest uppercase flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span>VIP Sovereign</span>
+</div>
+</div>
+<!-- Center Card Chip & Visual Accent -->
+<div class="relative z-10 my-6 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<!-- Gold Microchip Mockup -->
+<div class="w-12 h-9 rounded-md bg-gradient-to-r from-primary-fixed-dim via-primary to-primary-container p-1 shadow-md flex flex-col justify-between">
+<div class="h-0.5 w-full bg-on-primary/30 rounded"></div>
+<div class="h-0.5 w-3/4 bg-on-primary/30 rounded"></div>
+<div class="h-0.5 w-full bg-on-primary/30 rounded"></div>
+</div>
+<span class="material-symbols-outlined text-primary/60 text-[26px]">contactless</span>
+</div>
+<div class="text-right">
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase tracking-wider">Member ID</span>
+<span class="font-headline-sm text-headline-sm text-on-surface tracking-wider">AGY-VIP-00918</span>
+</div>
+</div>
+<!-- Member Name and Expiry -->
+<div class="relative z-10 flex items-end justify-between pt-2">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider block">Exclusive Member</span>
+<span class="font-headline-md text-headline-md text-primary tracking-wide">Lord Sterling Vance</span>
+</div>
+<div class="text-right">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider block">Valid Thru</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold tracking-widest">12 / 2026</span>
+</div>
+</div>
+<!-- Tier Privileges Pills Horizontal Scroll -->
+<div class="relative z-10 mt-5 pt-4 bg-surface-container-lowest/70 -mx-6 -mb-6 px-6 py-3.5 flex items-center gap-2 overflow-x-auto">
+<span class="shrink-0 px-3 py-1 rounded-full bg-surface-container text-primary font-label-sm text-label-sm uppercase tracking-wide flex items-center gap-1.5 shadow-sm">
+<span class="material-symbols-outlined text-[14px]">upgrade</span>
+        Complimentary Villa Upgrade
+      </span>
+<span class="shrink-0 px-3 py-1 rounded-full bg-surface-container text-primary font-label-sm text-label-sm uppercase tracking-wide flex items-center gap-1.5 shadow-sm">
+<span class="material-symbols-outlined text-[14px]">directions_boat</span>
+        Private Yacht 4hrs/stay
+      </span>
+<span class="shrink-0 px-3 py-1 rounded-full bg-surface-container text-primary font-label-sm text-label-sm uppercase tracking-wide flex items-center gap-1.5 shadow-sm">
+<span class="material-symbols-outlined text-[14px]">concierge</span>
+        Personal 24/7 Butler
+      </span>
+</div>
+</div>
+<!-- Dedicated Butler Contact Card -->
+<div class="rounded-xl bg-surface-container-high p-space-md shadow-xl flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="relative">
+<img class="w-14 h-14 rounded-full object-cover shadow-lg" data-alt="Refined British head butler in bespoke dark navy tailored suit and golden lapel insignia standing inside a luxurious candlelit resort lobby with warm golden illumination" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_LoTN5f0NCSsFm2INLz-EdW9C-r9G5z78DAp_pXCVug8spJJifQaLfe3FsQB7sAHODpwWjJyqDhehJ7U0jG5-pS_BckQs0M9I-08JYvN6cF2cj1AbL3c1GDRGdJU0M1Yp6VhsETrptJHEbXS_Ihi2xZlDDloaOlmXrp6kdNYRVi5d3aNHVIq81ruKmj-fAtITg9YuWuFvnM0Opxutn1ccPf0498LEA5IG_wFrtFU"/>
+<span class="absolute bottom-0 right-0 w-3.5 h-3.5 rounded-full bg-primary ring-2 ring-surface-container-high"></span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-headline-sm text-headline-sm text-on-surface">Julian Vance</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-lowest text-primary font-label-sm text-label-sm uppercase">Active Now</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Senior Private Concierge &amp; Master Butler</span>
+<span class="font-label-sm text-label-sm text-secondary">Average response &lt; 2 minutes</span>
+</div>
+</div>
+</div>
+<!-- Butler Quick Action Buttons -->
+<div class="grid grid-cols-2 gap-space-sm pt-space-xs">
+<button class="w-full py-3 px-space-sm rounded-lg bg-surface-container-lowest hover:bg-surface-variant text-on-surface font-label-md text-label-md flex items-center justify-center gap-2 transition-colors" id="direct-chat-btn">
+<span class="material-symbols-outlined text-primary text-[20px]">chat</span>
+<span>Direct Chat</span>
+</button>
+<button class="w-full py-3 px-space-sm rounded-lg bg-gradient-to-r from-primary to-primary-container text-on-primary font-label-md text-label-md font-bold uppercase tracking-wider flex items-center justify-center gap-2 shadow-[0_0_20px_rgba(242,202,80,0.3)] active:scale-95 transition-transform" id="summon-butler-btn">
+<span class="material-symbols-outlined text-[20px]">room_service</span>
+<span>Call Butler</span>
+</button>
+</div>
+</div>
+<!-- Quick Concierge Butler Services Grid -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Butler Experiences &amp; Services</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Tap to summon instant white-glove assistance</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">6 Available</span>
+</div>
+<div class="grid grid-cols-2 gap-space-sm">
+<!-- Service 1: Instant Butler Call -->
+<button class="concierge-card text-left p-space-md rounded-xl bg-surface-container hover:bg-surface-container-high transition-colors flex flex-col justify-between h-36 relative overflow-hidden group shadow-md">
+<div class="flex items-center justify-between w-full">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[22px]">notifications_active</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary uppercase">Immediate</span>
+</div>
+<div>
+<span class="font-headline-sm text-headline-sm text-on-surface block leading-tight">Instant Butler</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 mt-0.5">Paging Julian Vance to Villa 108</span>
+</div>
+</button>
+<!-- Service 2: Luggage & Steam -->
+<button class="concierge-card text-left p-space-md rounded-xl bg-surface-container hover:bg-surface-container-high transition-colors flex flex-col justify-between h-36 relative overflow-hidden group shadow-md">
+<div class="flex items-center justify-between w-full">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-secondary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[22px]">iron</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary uppercase">Valet</span>
+</div>
+<div>
+<span class="font-headline-sm text-headline-sm text-on-surface block leading-tight">Unpack &amp; Steam</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 mt-0.5">Luggage handling &amp; wardrobe care</span>
+</div>
+</button>
+<!-- Service 3: Private Island Dining -->
+<button class="concierge-card text-left p-space-md rounded-xl bg-surface-container hover:bg-surface-container-high transition-colors flex flex-col justify-between h-36 relative overflow-hidden group shadow-md">
+<div class="flex items-center justify-between w-full">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[22px]">outdoor_grill</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary uppercase">Culinary</span>
+</div>
+<div>
+<span class="font-headline-sm text-headline-sm text-on-surface block leading-tight">Island Dining</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 mt-0.5">Sandbank candlelight degustation</span>
+</div>
+</button>
+<!-- Service 4: Chauffeured Maybach / Heli -->
+<button class="concierge-card text-left p-space-md rounded-xl bg-surface-container hover:bg-surface-container-high transition-colors flex flex-col justify-between h-36 relative overflow-hidden group shadow-md">
+<div class="flex items-center justify-between w-full">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-secondary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[22px]">flight_takeoff</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary uppercase">Transfer</span>
+</div>
+<div>
+<span class="font-headline-sm text-headline-sm text-on-surface block leading-tight">Maybach / Heli</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 mt-0.5">VIP tarmac clearance &amp; fleet</span>
+</div>
+</button>
+<!-- Service 5: In-Villa Spa Treatment -->
+<button class="concierge-card text-left p-space-md rounded-xl bg-surface-container hover:bg-surface-container-high transition-colors flex flex-col justify-between h-36 relative overflow-hidden group shadow-md">
+<div class="flex items-center justify-between w-full">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[22px]">spa</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary uppercase">Wellness</span>
+</div>
+<div>
+<span class="font-headline-sm text-headline-sm text-on-surface block leading-tight">In-Villa Spa</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 mt-0.5">Ayurvedic oils &amp; deep massage</span>
+</div>
+</button>
+<!-- Service 6: Wine Cellar Sommelier Selection -->
+<button class="concierge-card text-left p-space-md rounded-xl bg-surface-container hover:bg-surface-container-high transition-colors flex flex-col justify-between h-36 relative overflow-hidden group shadow-md">
+<div class="flex items-center justify-between w-full">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-secondary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[22px]">wine_bar</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary uppercase">Cellar</span>
+</div>
+<div>
+<span class="font-headline-sm text-headline-sm text-on-surface block leading-tight">Sommelier Vault</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 mt-0.5">Grand Cru vintage reserve tasting</span>
+</div>
+</button>
+</div>
+</div>
+<!-- Real-time Request Toast Modal Backdrop -->
+<div class="fixed inset-x-4 bottom-24 p-4 rounded-xl bg-surface-container-lowest/95 backdrop-blur-xl shadow-2xl flex items-center justify-between gap-3 transform translate-y-32 opacity-0 transition-all duration-300 pointer-events-none z-50" id="service-toast">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]">check_circle</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-semibold" id="toast-title">Butler Summoned</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant" id="toast-subtitle">Julian Vance is en route to Villa 108</p>
+</div>
+</div>
+<button class="w-8 h-8 flex items-center justify-center text-on-surface-variant hover:text-on-surface" id="close-toast">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+</div>
+<script>
+  (function() {
+    const toast = document.getElementById('service-toast');
+    const toastTitle = document.getElementById('toast-title');
+    const toastSub = document.getElementById('toast-subtitle');
+    const closeToast = document.getElementById('close-toast');
+    let toastTimeout;
+
+    function showToast(title, subtitle) {
+      if (!toast) return;
+      toastTitle.textContent = title;
+      toastSub.textContent = subtitle;
+      toast.classList.remove('translate-y-32', 'opacity-0', 'pointer-events-none');
+      toast.classList.add('translate-y-0', 'opacity-100', 'pointer-events-auto');
+
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        hideToast();
+      }, 4000);
+    }
+
+    function hideToast() {
+      if (!toast) return;
+      toast.classList.add('translate-y-32', 'opacity-0', 'pointer-events-none');
+      toast.classList.remove('translate-y-0', 'opacity-100', 'pointer-events-auto');
+    }
+
+    if (closeToast) {
+      closeToast.addEventListener('click', hideToast);
+    }
+
+    const unlockBtn = document.getElementById('unlock-btn');
+    if (unlockBtn) {
+      unlockBtn.addEventListener('click', () => {
+        showToast('Villa 108 Unlocked', 'NFC encrypted handshake verified successfully.');
+      });
+    }
+
+    const summonBtn = document.getElementById('summon-butler-btn');
+    if (summonBtn) {
+      summonBtn.addEventListener('click', () => {
+        showToast('Butler Notified', 'Julian Vance has received your priority beacon.');
+      });
+    }
+
+    const chatBtn = document.getElementById('direct-chat-btn');
+    if (chatBtn) {
+      chatBtn.addEventListener('click', () => {
+        showToast('Connecting Concierge Line', 'Opening encrypted private channel with Julian...');
+      });
+    }
+
+    const serviceCards = document.querySelectorAll('.concierge-card');
+    serviceCards.forEach(card => {
+      card.addEventListener('click', () => {
+        const titleEl = card.querySelector('span.font-headline-sm');
+        const serviceName = titleEl ? titleEl.textContent.trim() : 'Service';
+        showToast(serviceName + ' Requested', 'Your request has been dispatched to Julian Vance.');
+      });
+    });
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-lowest/85 backdrop-blur-2xl shadow-[0_-8px_32px_rgba(0,0,0,0.7)]" data-active-classes="text-primary font-semibold"><div class="flex justify-between items-center h-20 px-space-sm max-w-md mx-auto"><a class="flex flex-col items-center justify-center gap-1 min-w-[56px] min-h-[44px] py-1 text-on-surface-variant hover:text-on-surface transition-all duration-300" data-path="resort-portal" href="#"><span class="material-symbols-outlined text-[24px]">hotel_class</span><span class="font-label-sm text-label-sm tracking-wider uppercase">Home</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[56px] min-h-[44px] py-1 text-on-surface-variant hover:text-on-surface transition-all duration-300" data-path="suites-and-reservations" href="#"><span class="material-symbols-outlined text-[24px]">calendar_month</span><span class="font-label-sm text-label-sm tracking-wider uppercase">Bookings</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[56px] min-h-[44px] py-1 text-on-surface-variant hover:text-on-surface transition-all duration-300" data-path="gourmet-dining" href="#"><span class="material-symbols-outlined text-[24px]">restaurant</span><span class="font-label-sm text-label-sm tracking-wider uppercase">Dining</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[56px] min-h-[44px] py-1 text-on-surface-variant hover:text-on-surface transition-all duration-300" data-path="order-status-live" href="#"><span class="material-symbols-outlined text-[24px]">room_service</span><span class="font-label-sm text-label-sm tracking-wider uppercase">Status</span></a><a aria-current="page" class="flex flex-col items-center justify-center gap-1 min-w-[56px] min-h-[44px] py-1 transition-all duration-300 text-primary font-semibold" data-path="butler-and-membership" href="#"><span class="material-symbols-outlined text-[24px]">concierge</span><span class="font-label-sm text-label-sm tracking-wider uppercase">Account</span></a></div></nav></body></html>

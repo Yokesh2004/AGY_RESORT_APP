@@ -1,0 +1,6 @@
+{
+  "name": "AGY Resort",
+  "description": "Luxury sanctuary portal for AGY Resort featuring suite bookings, 360° virtual tours, gourmet in-villa dining, live concierge tracking, and VIP sovereign butler services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

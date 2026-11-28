@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-primary": "#3c2f00", "surface-tint": "#e9c349", "on-tertiary": "#571e00", "inverse-surface": "#dfe4e0", "surface-container": "#1c211f", "surface-container-lowest": "#0a0f0d", "primary-container": "#d4af37", "on-secondary-fixed-variant": "#314c42", "surface-variant": "#313633", "inverse-primary": "#735c00", "outline-variant": "#4d4635", "primary-fixed-dim": "#e9c349", "error": "#ffb4ab", "tertiary-fixed-dim": "#ffb595", "tertiary-container": "#ff996a", "secondary-fixed": "#cbe9db", "background": "#0f1412", "outline": "#99907c", "on-secondary-fixed": "#042017", "on-primary-fixed": "#241a00", "primary-fixed": "#ffe088", "surface-container-highest": "#313633", "on-tertiary-container": "#792d00", "on-primary-fixed-variant": "#574500", "secondary": "#afcdbf", "surface-dim": "#0f1412", "surface-container-low": "#181d1b", "on-tertiary-fixed": "#360f00", "on-surface": "#dfe4e0", "on-secondary": "#1a352c", "secondary-fixed-dim": "#afcdbf", "tertiary": "#ffc1a6", "surface-container-high": "#262b29", "surface-bright": "#353a38", "surface": "#0f1412", "error-container": "#93000a", "on-secondary-container": "#a4c2b5", "on-tertiary-fixed-variant": "#7c2e00", "tertiary-fixed": "#ffdbcd", "on-background": "#dfe4e0", "inverse-on-surface": "#2c322f", "on-primary-container": "#554300", "primary": "#f2ca50", "on-error": "#690005", "on-surface-variant": "#d0c5af", "secondary-container": "#365146", "on-error-container": "#ffdad6" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-xs": "0.25rem", "space-sm": "0.5rem", "space-xl": "2.5rem", "gutter": "1rem", "space-md": "1rem", "margin": "1.5rem", "gutter-mobile": "0.75rem", "margin-mobile": "1.25rem", "space-lg": "1.5rem" }, fontFamily: { "headline-lg": ["Playfair Display"], "display-lg-mobile": ["Playfair Display"], "label-sm": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "display-lg": ["Playfair Display"], "label-lg": ["Plus Jakarta Sans"], "headline-md": ["Playfair Display"], "label-md": ["Plus Jakarta Sans"], "headline-sm": ["Playfair Display"], "body-sm": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"] }, fontSize: { "headline-lg": ["32px", { lineHeight: "40px", letterSpacing: "-0.01em", fontWeight: "600" }], "display-lg-mobile": ["36px", { lineHeight: "44px", letterSpacing: "-0.01em", fontWeight: "600" }], "label-sm": ["10px", { lineHeight: "14px", letterSpacing: "0.12em", fontWeight: "700" }], "body-lg": ["16px", { lineHeight: "26px", letterSpacing: "0.01em", fontWeight: "400" }], "display-lg": ["48px", { lineHeight: "56px", letterSpacing: "-0.02em", fontWeight: "600" }], "label-lg": ["14px", { lineHeight: "20px", letterSpacing: "0.06em", fontWeight: "600" }], "headline-md": ["26px", { lineHeight: "34px", letterSpacing: "0em", fontWeight: "500" }], "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.08em", fontWeight: "600" }], "headline-sm": ["20px", { lineHeight: "28px", letterSpacing: "0.01em", fontWeight: "500" }], "body-sm": ["12px", { lineHeight: "18px", letterSpacing: "0.01em", fontWeight: "400" }], "body-md": ["14px", { lineHeight: "22px", letterSpacing: "0em", fontWeight: "400" }] } } } }</script><style>@layer base{html,body{width:100vw;min-height:100%;margin:0;padding:0;background-color:#0f1412;color:#dfe4e0;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface-container-low/85 backdrop-blur-xl shadow-[0_4px_24px_rgba(0,0,0,0.45)]"><div class="h-20 px-margin-mobile flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><img alt="AGY Resort 5-Star Crest Logo" class="h-8 w-auto object-contain shrink-0" src="https://lh3.googleusercontent.com/aida/ALJJyrDIpg8zH2NbeHEG1Fuvc9cJ83xBt59m4t8MTELQLpVzhCfSTcQuswhjlEFy7j67fu78oYcuex8rXnO0FrxyNxGmdrLxhK_wpNf_LSN2wQ6HAnkxrCdGvoC9bIyzW13QoUvLigEZWnHpYflQaC-YOJB_lVGhHouEEYd82LEVJB-3emkTMHz5u6_7cHc5yYTnoZJiWaVZVlxviJL-nsBcV0BGa9_5sJ2_y2FEbkZTVLA"/><div class="flex flex-col min-w-0"><span class="font-headline-sm text-headline-sm text-primary tracking-wide leading-none truncate">AGY Resort</span><div class="inline-flex items-center gap-1 bg-surface-container/90 px-2 py-0.5 rounded-full mt-1 w-max"><span class="material-symbols-outlined text-primary text-[12px] leading-none shrink-0">location_on</span><span class="font-label-sm text-label-sm text-on-surface-variant truncate uppercase">Goa / Bali</span></div></div></div><div class="flex items-center gap-space-xs shrink-0"><span class="sr-only">Resort Portal</span><button aria-label="Notifications" class="relative w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-primary shadow-[0_0_8px_rgba(242,202,80,0.8)]"></span></button><button aria-label="VIP Guest Profile" class="relative p-0.5 rounded-full ring-1 ring-primary/40 hover:ring-primary transition-all ml-1"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKpOGh1IPr2HV5Xte9ZKdBbuX4pQLtu0SQu-PaFf1n2S-hEggg3HxI4Zi9mkU3DPd5GI88LMwtAE44odkFu_rEy5YaO22UpAo0xtzr-E9nmpy0RqIECLzUatMQ7DxcyFAqAWtOoMvPXc4w0ph4x5PwZIWEqG7XJ5S6MOhyX7cSZIt2HSoPHb0Kpn-NGjIhMiuZxpD_1rOJHwhuDvlMv7lDu37-vuZJCe0bEUUck3k"/></button></div></div></header><main class="flex-1 flex flex-col relative w-full pt-20 pb-28 bg-surface"><div class="flex flex-col w-full pb-10">
+<!-- Subtle Ambient Glow Orbs -->
+<div class="relative w-full overflow-hidden">
+<div class="absolute -top-12 left-1/2 -translate-x-1/2 w-80 h-44 bg-primary/10 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute top-96 -left-20 w-60 h-60 bg-secondary-container/30 rounded-full blur-3xl pointer-events-none"></div>
+<!-- VIP Welcome Greeting -->
+<section class="px-margin-mobile pt-3 pb-4 relative z-10">
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5 mb-1">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">Sanctuary of Serenity</span>
+</div>
+<h1 class="font-headline-sm text-headline-sm text-on-surface">Welcome, Lord Sterling</h1>
+</div>
+<div class="flex items-center gap-1.5 bg-surface-container-high/90 px-3 py-1.5 rounded-full shadow-[0_4px_16px_rgba(0,0,0,0.4)]">
+<span class="material-symbols-outlined text-primary text-[15px]" style="font-variation-settings: 'FILL' 1;">diamond</span>
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">Emerald Elite</span>
+</div>
+</div>
+</section>
+<!-- Luxury Dual Toggle: Stay vs Dine -->
+<section class="px-margin-mobile mb-4 relative z-10">
+<div class="bg-surface-container-lowest/90 p-1 rounded-full shadow-[0_8px_24px_rgba(0,0,0,0.6)] flex items-center justify-between">
+<button class="flex-1 flex items-center justify-center gap-2 py-2.5 px-3 rounded-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-label-md text-label-md transition-all duration-300 shadow-[0_2px_12px_rgba(242,202,80,0.35)]" id="toggle-stay-btn">
+<span class="material-symbols-outlined text-[18px]">bed</span>
+<span>Book A Suite</span>
+</button>
+<button class="flex-1 flex items-center justify-center gap-2 py-2.5 px-3 rounded-full text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all duration-300" id="toggle-dine-btn">
+<span class="material-symbols-outlined text-[18px]">restaurant_menu</span>
+<span>Order Dining</span>
+</button>
+</div>
+</section>
+<!-- Quick Booking Engine Engine Card -->
+<section class="px-margin-mobile mb-6 relative z-10">
+<div class="bg-surface-container-low/90 backdrop-blur-2xl rounded-xl p-4 shadow-[0_16px_36px_rgba(0,0,0,0.65),0_0_24px_rgba(212,175,55,0.06)]">
+<!-- Dates Selector -->
+<div class="flex items-center gap-3 p-3 rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors cursor-pointer mb-2.5">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]">calendar_today</span>
+</div>
+<div class="flex-1 min-w-0">
+<span class="font-label-sm text-label-sm text-outline block uppercase tracking-wider">Stay Period</span>
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold truncate">Oct 24 — Oct 28</span>
+<span class="font-label-sm text-label-sm bg-surface-container-highest px-2 py-0.5 rounded-full text-primary">4 Nights</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-2 mb-3">
+<!-- Guests Selector -->
+<div class="flex items-center gap-2.5 p-3 rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors cursor-pointer">
+<div class="w-9 h-9 rounded-full bg-surface-container-highest flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[18px]">group</span>
+</div>
+<div class="min-w-0">
+<span class="font-label-sm text-label-sm text-outline block uppercase">Guests</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate block">2 Adults, 1 Child</span>
+</div>
+</div>
+<!-- Suite Tier Selector -->
+<div class="flex items-center gap-2.5 p-3 rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors cursor-pointer">
+<div class="w-9 h-9 rounded-full bg-surface-container-highest flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[18px]">king_bed</span>
+</div>
+<div class="min-w-0">
+<span class="font-label-sm text-label-sm text-outline block uppercase">Class</span>
+<span class="font-label-md text-label-md text-primary font-semibold truncate block">Ocean Villa</span>
+</div>
+</div>
+</div>
+<!-- Check Availability Button -->
+<button class="w-full py-3.5 px-4 rounded-full bg-gradient-to-r from-primary via-primary-container to-surface-tint text-on-primary font-label-md text-label-md font-bold tracking-wider uppercase flex items-center justify-center gap-2 shadow-[0_6px_20px_rgba(242,202,80,0.3)] hover:brightness-110 active:scale-[0.99] transition-all">
+<span>Check Sanctuary Availability</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</section>
+<!-- Curated Bespoke Experiences Strip -->
+<section class="mb-7 relative z-10">
+<div class="px-margin-mobile flex items-center justify-between mb-3">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest block">Signature Privileges</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Curated Pleasures</h2>
+</div>
+<button class="text-on-surface-variant hover:text-primary flex items-center gap-1 font-label-sm text-label-sm uppercase tracking-wider transition-colors">
+<span>View All</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+</button>
+</div>
+<!-- Micro Cards Horizontal Scroll -->
+<div class="flex gap-3 overflow-x-auto px-margin-mobile scrollbar-none pb-2">
+<!-- Amenity 1 -->
+<div class="flex-none w-36 bg-surface-container-low rounded-xl p-3.5 flex flex-col justify-between shadow-[0_8px_20px_rgba(0,0,0,0.45)] hover:bg-surface-container transition-all">
+<div class="w-10 h-10 rounded-full bg-secondary-container/40 flex items-center justify-center text-primary mb-3">
+<span class="material-symbols-outlined text-[20px]">helicopter</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-outline uppercase block">Arrival</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold leading-tight block mt-0.5">Helipad Transfer</span>
+</div>
+</div>
+<!-- Amenity 2 -->
+<div class="flex-none w-36 bg-surface-container-low rounded-xl p-3.5 flex flex-col justify-between shadow-[0_8px_20px_rgba(0,0,0,0.45)] hover:bg-surface-container transition-all">
+<div class="w-10 h-10 rounded-full bg-secondary-container/40 flex items-center justify-center text-primary mb-3">
+<span class="material-symbols-outlined text-[20px]">directions_boat</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-outline uppercase block">Excursion</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold leading-tight block mt-0.5">Yacht Charter</span>
+</div>
+</div>
+<!-- Amenity 3 -->
+<div class="flex-none w-36 bg-surface-container-low rounded-xl p-3.5 flex flex-col justify-between shadow-[0_8px_20px_rgba(0,0,0,0.45)] hover:bg-surface-container transition-all">
+<div class="w-10 h-10 rounded-full bg-secondary-container/40 flex items-center justify-center text-primary mb-3">
+<span class="material-symbols-outlined text-[20px]">wine_bar</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-outline uppercase block">Sommelier</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold leading-tight block mt-0.5">Chandon Tasting</span>
+</div>
+</div>
+<!-- Amenity 4 -->
+<div class="flex-none w-36 bg-surface-container-low rounded-xl p-3.5 flex flex-col justify-between shadow-[0_8px_20px_rgba(0,0,0,0.45)] hover:bg-surface-container transition-all">
+<div class="w-10 h-10 rounded-full bg-secondary-container/40 flex items-center justify-center text-primary mb-3">
+<span class="material-symbols-outlined text-[20px]">spa</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-outline uppercase block">Wellness</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold leading-tight block mt-0.5">Ayurvedic Ocean Spa</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Exclusive Room Showcase Header -->
+<section class="px-margin-mobile mb-3.5 relative z-10 flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest block">The Sanctuary Collection</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Experience Ultimate Luxury</h2>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm">
+<span class="text-primary font-bold">1</span>
+<span>/</span>
+<span>3</span>
+</div>
+</section>
+<!-- Suites Carousel -->
+<section class="mb-8 relative z-10">
+<div class="flex gap-4 overflow-x-auto px-margin-mobile scrollbar-none snap-x snap-mandatory">
+<!-- Suite Card 1: Presidential Oceanfront Villa -->
+<div class="flex-none w-[86vw] max-w-sm snap-center bg-surface-container-low rounded-2xl overflow-hidden shadow-[0_16px_40px_rgba(0,0,0,0.65)] flex flex-col">
+<div class="relative w-full h-56">
+<img class="w-full h-full object-cover" data-alt="Hyper-luxurious private oceanfront villa at sunset with a cantilevered infinity pool reflecting deep emerald water, golden lantern glows, teak wood decking, sleek tropical architecture, mist rising, and lush palm fronds against midnight sky." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKEf7iDSvwTHDG0NUJazHUKuhY8XUjogBqz24TwTwpRaVDOA2QxR6dkzF196uCZp5_wyD68YcKhdw_bVqhY_qSDuyInRGE3lKNu0Wxm_1x1xSWfK9A9IRuXDhLeL8AJu17h5NfwdJH1dhAR7nYcd5HNZkhvflrId1Vz_43zpRQH0auRgCsKF3KikTOix27QoTpAEMwwFLdG0tqAuVVhacXJf27D0zDl5wBNxXjY3g"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-low via-surface-container-low/20 to-transparent"></div>
+<div class="absolute top-3 left-3 flex items-center gap-1.5 bg-surface-container-lowest/80 backdrop-blur-md px-2.5 py-1 rounded-full text-primary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span>5.0 (68 VIP Reviews)</span>
+</div>
+<button aria-label="Add to Wishlist" class="absolute top-3 right-3 w-8 h-8 rounded-full bg-surface-container-lowest/70 backdrop-blur-md flex items-center justify-center text-on-surface-variant hover:text-error transition-colors">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<div class="absolute bottom-3 left-3 right-3 flex items-end justify-between">
+<div>
+<span class="font-label-sm text-label-sm uppercase text-secondary tracking-widest">Presidential Sanctuary</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface leading-tight">Oceanfront Villa</h3>
+</div>
+<div class="text-right">
+<span class="font-headline-sm text-headline-sm text-primary font-bold leading-none">$1,450</span>
+<span class="font-label-sm text-label-sm text-outline block">/ night</span>
+</div>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-3">
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-primary">pool</span>
+                180° Infinity Pool
+              </span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-primary">person</span>
+                Dedicated Butler
+              </span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-primary">straighten</span>
+                3,400 sq.ft
+              </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+              Perched above the azure Goan shoreline, showcasing panoramic emerald sea horizons, artisanal brass details, and round-the-clock bespoke culinary services.
+            </p>
+<div class="grid grid-cols-2 gap-2 pt-1">
+<button class="py-2.5 px-3 rounded-full bg-surface-container-high hover:bg-surface-bright text-on-surface font-label-sm text-label-sm font-semibold flex items-center justify-center gap-1.5 transition-colors">
+<span class="material-symbols-outlined text-[16px] text-primary">view_in_ar</span>
+<span>Virtual Tour 360°</span>
+</button>
+<button class="py-2.5 px-3 rounded-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-label-sm text-label-sm font-bold uppercase tracking-wider flex items-center justify-center shadow-[0_4px_14px_rgba(242,202,80,0.25)] hover:brightness-110 active:scale-[0.98] transition-all">
+<span>Book Suite</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Suite Card 2: Royal Emerald Lagoon Pavilion -->
+<div class="flex-none w-[86vw] max-w-sm snap-center bg-surface-container-low rounded-2xl overflow-hidden shadow-[0_16px_40px_rgba(0,0,0,0.65)] flex flex-col">
+<div class="relative w-full h-56">
+<img class="w-full h-full object-cover" data-alt="Overwater luxury villa perched on serene nocturnal emerald lagoon waters with glowing warm submerged pool lights, thatched teak ceilings, champagne glasses on outdoor teak table under twilight stars." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvLKyF-u4LUGjc144_sEYe-v9fC5rQHTjnGB0Y-Qa3hcBvGAn0XQhPbCNPTpRiOHGX5msATxNQnXTPra5npfUu7oYUg3hfc8zKh5gbrRJYyhZrYgHGvYagUwNkCan_-RptLbmIeZkNN4_52kaFeKe_OP7UnBlqi4tsfFHukXhhJaIyJtueYCxOfcbMZO6fWKl7rq3DHZ78gsgJzgrzXXiLn9t2rvOIejCZL1LD310"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-low via-surface-container-low/20 to-transparent"></div>
+<div class="absolute top-3 left-3 flex items-center gap-1.5 bg-surface-container-lowest/80 backdrop-blur-md px-2.5 py-1 rounded-full text-primary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span>4.9 (42 VIP Reviews)</span>
+</div>
+<button aria-label="Add to Wishlist" class="absolute top-3 right-3 w-8 h-8 rounded-full bg-surface-container-lowest/70 backdrop-blur-md flex items-center justify-center text-on-surface-variant hover:text-error transition-colors">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<div class="absolute bottom-3 left-3 right-3 flex items-end justify-between">
+<div>
+<span class="font-label-sm text-label-sm uppercase text-secondary tracking-widest">Overwater Haven</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface leading-tight">Emerald Lagoon Pavilion</h3>
+</div>
+<div class="text-right">
+<span class="font-headline-sm text-headline-sm text-primary font-bold leading-none">$890</span>
+<span class="font-label-sm text-label-sm text-outline block">/ night</span>
+</div>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-3">
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-primary">hot_tub</span>
+                Overwater Jacuzzi
+              </span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-primary">deck</span>
+                Private Sundeck
+              </span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-primary">wine_bar</span>
+                Curated Cellar
+              </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+              Gentle lagoon breezes and direct crystal-water ladder access paired with handcrafted Balinese stone bathtubs and starlight dining.
+            </p>
+<div class="grid grid-cols-2 gap-2 pt-1">
+<button class="py-2.5 px-3 rounded-full bg-surface-container-high hover:bg-surface-bright text-on-surface font-label-sm text-label-sm font-semibold flex items-center justify-center gap-1.5 transition-colors">
+<span class="material-symbols-outlined text-[16px] text-primary">view_in_ar</span>
+<span>Virtual Tour 360°</span>
+</button>
+<button class="py-2.5 px-3 rounded-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-label-sm text-label-sm font-bold uppercase tracking-wider flex items-center justify-center shadow-[0_4px_14px_rgba(242,202,80,0.25)] hover:brightness-110 active:scale-[0.98] transition-all">
+<span>Book Suite</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Suite Card 3: Midnight Sunset Penthouse -->
+<div class="flex-none w-[86vw] max-w-sm snap-center bg-surface-container-low rounded-2xl overflow-hidden shadow-[0_16px_40px_rgba(0,0,0,0.65)] flex flex-col">
+<div class="relative w-full h-56">
+<img class="w-full h-full object-cover" data-alt="High-elevation luxury penthouse suite at midnight, floor-to-ceiling glass walls overlooking illuminated tropical coastline and glowing pool terrace with private glass cantilevered fire pit." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMGShfPrNvdv2k2PIL9IQXf72HDAzUneCfGl-1cAvWwQhVAqwbu2f89HY1msf3dquPtNCNIUNLlkzdGsiWyBE4sJLd2ceYc9xV4t9hdUUCgIVQHlh9uE4zBmwlCDGhAZXEIyIP7k9yaPQPA9ZAYkKTp97SJoOQvEyaVv7_BsG_ddLFUw-CK2SuZ-gBNJxirKCj2dSZEdBdppp4uGOcSaW78YaOAtc_obH-L6lHQnI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-low via-surface-container-low/20 to-transparent"></div>
+<div class="absolute top-3 left-3 flex items-center gap-1.5 bg-surface-container-lowest/80 backdrop-blur-md px-2.5 py-1 rounded-full text-primary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span>4.98 (39 VIP Reviews)</span>
+</div>
+<button aria-label="Add to Wishlist" class="absolute top-3 right-3 w-8 h-8 rounded-full bg-surface-container-lowest/70 backdrop-blur-md flex items-center justify-center text-on-surface-variant hover:text-error transition-colors">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<div class="absolute bottom-3 left-3 right-3 flex items-end justify-between">
+<div>
+<span class="font-label-sm text-label-sm uppercase text-secondary tracking-widest">Rooftop Crown</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface leading-tight">Midnight Penthouse</h3>
+</div>
+<div class="text-right">
+<span class="font-headline-sm text-headline-sm text-primary font-bold leading-none">$1,150</span>
+<span class="font-label-sm text-label-sm text-outline block">/ night</span>
+</div>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-3">
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-primary">visibility</span>
+                360° Coast Vista
+              </span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-primary">flight_takeoff</span>
+                Helicopter Included
+              </span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-primary">fireplace</span>
+                Obsidian Fire Pit
+              </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+              The pinnacle of AGY hospitality. High above the jungle canopy with a private rooftop sky-deck, soundproof theater lounge, and master sommelier on call.
+            </p>
+<div class="grid grid-cols-2 gap-2 pt-1">
+<button class="py-2.5 px-3 rounded-full bg-surface-container-high hover:bg-surface-bright text-on-surface font-label-sm text-label-sm font-semibold flex items-center justify-center gap-1.5 transition-colors">
+<span class="material-symbols-outlined text-[16px] text-primary">view_in_ar</span>
+<span>Virtual Tour 360°</span>
+</button>
+<button class="py-2.5 px-3 rounded-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-label-sm text-label-sm font-bold uppercase tracking-wider flex items-center justify-center shadow-[0_4px_14px_rgba(242,202,80,0.25)] hover:brightness-110 active:scale-[0.98] transition-all">
+<span>Book Suite</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Resort Direct Concierge Hotline Card -->
+<section class="px-margin-mobile mb-4 relative z-10">
+<div class="bg-gradient-to-r from-surface-container-high via-surface-container to-surface-container-high rounded-xl p-4 shadow-[0_12px_28px_rgba(0,0,0,0.5)] flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-11 h-11 rounded-full bg-primary/20 flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[24px]">support_agent</span>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold">Private Butler Direct</h4>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Instant WhatsApp &amp; In-Villa Dispatch</span>
+</div>
+</div>
+<button class="px-3.5 py-1.5 rounded-full bg-surface-container-highest hover:bg-primary/20 text-primary font-label-sm text-label-sm uppercase font-semibold transition-colors">
+          Connect
+        </button>
+</div>
+</section>
+</div>
+</div>
+<script>
+  (function() {
+    const stayBtn = document.getElementById('toggle-stay-btn');
+    const dineBtn = document.getElementById('toggle-dine-btn');
+
+    if (stayBtn && dineBtn) {
+      stayBtn.addEventListener('click', () => {
+        stayBtn.className = "flex-1 flex items-center justify-center gap-2 py-2.5 px-3 rounded-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-label-md text-label-md transition-all duration-300 shadow-[0_2px_12px_rgba(242,202,80,0.35)]";
+        dineBtn.className = "flex-1 flex items-center justify-center gap-2 py-2.5 px-3 rounded-full text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all duration-300";
+      });
+
+      dineBtn.addEventListener('click', () => {
+        dineBtn.className = "flex-1 flex items-center justify-center gap-2 py-2.5 px-3 rounded-full bg-gradient-to-r from-tertiary-container to-tertiary text-on-tertiary-container font-label-md text-label-md transition-all duration-300 shadow-[0_2px_12px_rgba(255,153,106,0.35)]";
+        stayBtn.className = "flex-1 flex items-center justify-center gap-2 py-2.5 px-3 rounded-full text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all duration-300";
+      });
+    }
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-lowest/85 backdrop-blur-2xl shadow-[0_-8px_32px_rgba(0,0,0,0.7)]" data-active-classes="text-primary font-semibold"><div class="flex justify-between items-center h-20 px-space-sm max-w-md mx-auto"><a aria-current="page" class="flex flex-col items-center justify-center gap-1 min-w-[56px] min-h-[44px] py-1 transition-all duration-300 text-primary font-semibold" data-path="resort-portal" href="#"><span class="material-symbols-outlined text-[24px]">hotel_class</span><span class="font-label-sm text-label-sm tracking-wider uppercase">Home</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[56px] min-h-[44px] py-1 text-on-surface-variant hover:text-on-surface transition-all duration-300" data-path="suites-and-reservations" href="#"><span class="material-symbols-outlined text-[24px]">calendar_month</span><span class="font-label-sm text-label-sm tracking-wider uppercase">Bookings</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[56px] min-h-[44px] py-1 text-on-surface-variant hover:text-on-surface transition-all duration-300" data-path="gourmet-dining" href="#"><span class="material-symbols-outlined text-[24px]">restaurant</span><span class="font-label-sm text-label-sm tracking-wider uppercase">Dining</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[56px] min-h-[44px] py-1 text-on-surface-variant hover:text-on-surface transition-all duration-300" data-path="order-status-live" href="#"><span class="material-symbols-outlined text-[24px]">room_service</span><span class="font-label-sm text-label-sm tracking-wider uppercase">Status</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[56px] min-h-[44px] py-1 text-on-surface-variant hover:text-on-surface transition-all duration-300" data-path="butler-and-membership" href="#"><span class="material-symbols-outlined text-[24px]">concierge</span><span class="font-label-sm text-label-sm tracking-wider uppercase">Account</span></a></div></nav></body></html>
